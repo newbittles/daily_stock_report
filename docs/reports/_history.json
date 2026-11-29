@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-11-30",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-11-30-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
     "date": "2026-11-28",
     "time": "06:30",
     "mode": "us_morning",
@@ -527,15 +536,6 @@
     "mode": "kr_open",
     "url": "reports/2026-11-19-kr-open.html",
     "summary": "금일 국내 증시는 코스피와 코스닥 지수 모두 변동 없는 보합권(+0.00%)에서 뚜렷한 방향성 없이 숨고르기를 이어가는 가운데, 화폐/금융자동화기기 및 OLED, 반도체 장비 테마 등이 상위에 이름을 올리고 있습니다. \n\n주요 종목 흐름을 보면 SK하",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-11-19",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-11-19-kr-pre.html",
-    "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
   }
