@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-01",
+    "time": "06:30",
+    "mode": "us_morning",
+    "url": "reports/2026-12-01-us.html",
+    "summary": "미국 증시는 알파벳(+7.35%)을 비롯한 AI 관련주의 급등과 반도체 섹터(+2.86%)의 강세에 힘입어 나스닥(+1.45%)과 필라델피아 반도체 지수(+2.74%)를 중심으로 상승 마감했습니다. 11월 한 달간의 극심한 변동성을 뒤로하고 커뮤니케이",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
     "date": "2026-11-30",
     "time": "23:40",
     "mode": "us_intraday",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-11-20-us.html",
     "summary": "간밤 미국 증시는 엔트로픽(Anthropic)의 나스닥 상장에도 불구하고 AI 열풍을 되살리지 못하며 다우(-2.19%), S&P500(-2.02%), 나스닥(-2.25%) 모두 급락 마감했습니다. 필라델피아 반도체 지수(-2.41%)를 비롯해 반도체",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-19",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-11-19-us-mid.html",
-    "summary": "금일 미국 증시는 앤스로픽(Anthropic) 상장에 대한 기대감으로 AI 투자 심리가 부활하며 나스닥(+1.50%)과 S&P500(+0.74%)이 상승한 반면, 다우 지수(-0.05%)는 소폭 하락 마감했습니다. 앤스로픽 IPO 뉴스를 계기로 반도체",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
