@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-02",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-02-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-02",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-02-us.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-11-21",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-11-21-us.html",
-    "summary": "S&P500 6,910(-3.70%) · 나스닥 22,618(-5.28%). 강세 섹터: 헬스케어/바이오, 에너지, 금융.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
