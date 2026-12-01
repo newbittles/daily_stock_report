@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T16:41:28.883438",
-  "date_str": "2026-11-30",
+  "generated_at": "2026-12-01T16:41:28.503966",
+  "date_str": "2026-12-01",
   "strategies": [
     "A. 수렴 후 대세상승 시작",
     "B. 주도주 20일선 눌림목",
@@ -9,22 +9,43 @@
   ],
   "by_strategy": {
     "A. 수렴 후 대세상승 시작": {
-      "20261130": [
+      "20261201": [
         {
-          "ticker": "056360",
-          "name": "코위버",
-          "reason": "수렴대 위로 상승전환 (수렴 2.4%) / 120선 위 (+10.8%) · MACD[GC,상승]; 거래대금 30억 (OK)",
+          "ticker": "069540",
+          "name": "빛과전자",
+          "reason": "수렴대 위로 상승전환 (수렴 3.9%) / 120선 위 (+15.2%) · MACD[GC,상승]; 거래대금 771억 (OK)",
           "endstage": false,
-          "price": 6060.0
+          "price": 3655.0
+        },
+        {
+          "ticker": "085620",
+          "name": "미래에셋생명",
+          "reason": "수렴대 위로 상승전환 (수렴 5.1%) / 120선 위 (+18.4%) · MACD[0선돌파,GC,0선위,상승]; 거래대금 488억 (OK)",
+          "endstage": false,
+          "price": 23400.0
+        },
+        {
+          "ticker": "030520",
+          "name": "한컴",
+          "reason": "수렴대 위로 상승전환 (수렴 3.6%) / 120선 위 (+2.6%) · MACD[GC,상승]; 거래대금 384억 (OK)",
+          "endstage": false,
+          "price": 17330.0
+        },
+        {
+          "ticker": "452190",
+          "name": "한빛레이저",
+          "reason": "수렴대 위로 상승전환 (수렴 1.9%) / 120선 위 (+10.1%) · MACD[상승]; 거래대금 452억 (OK)",
+          "endstage": false,
+          "price": 4690.0
         }
       ],
-      "20261127": [
+      "20261130": [
         {
-          "ticker": "158430",
-          "name": "아톤",
-          "reason": "수렴대 위로 상승전환 (수렴 4.4%) / 120선 위 (+10.1%) · MACD[GC,상승]; 거래대금 304억 (OK)",
+          "ticker": "115500",
+          "name": "케이씨에스",
+          "reason": "수렴대 위로 상승전환 (수렴 3.7%) / 120선 위 (+5.1%) · MACD[GC,상승]; 거래대금 117억 (OK)",
           "endstage": false,
-          "price": 5210.0
+          "price": 9670.0
         }
       ],
       "20261118": [
@@ -40,57 +61,71 @@
     "B. 주도주 20일선 눌림목": {},
     "C. 대세 정배열 추세추종": {},
     "D. 추세 반전": {
-      "20261130": [
+      "20261201": [
         {
           "ticker": "203650",
           "name": "드림시큐리티",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 655억 (OK)",
+          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 636억 (OK)",
           "endstage": false,
-          "price": 2745.0
+          "price": 2950.0
         },
         {
           "ticker": "356680",
           "name": "엑스게이트",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 2281억 (OK)",
+          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 2628억 (OK)",
+          "endstage": false,
+          "price": 19520.0
+        },
+        {
+          "ticker": "082270",
+          "name": "젬백스",
+          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 180억 (OK)",
+          "endstage": false,
+          "price": 13630.0
+        },
+        {
+          "ticker": "085620",
+          "name": "미래에셋생명",
+          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 488억 (OK)",
+          "endstage": false,
+          "price": 23400.0
+        },
+        {
+          "ticker": "115500",
+          "name": "케이씨에스",
+          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 407억 (OK)",
+          "endstage": false,
+          "price": 11150.0
+        },
+        {
+          "ticker": "456010",
+          "name": "아이씨티케이",
+          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 1837억 (OK)",
+          "endstage": false,
+          "price": 28300.0
+        }
+      ],
+      "20261130": [
+        {
+          "ticker": "203650",
+          "name": "드림시큐리티",
+          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 765억 (OK)",
+          "endstage": false,
+          "price": 2800.0
+        },
+        {
+          "ticker": "356680",
+          "name": "엑스게이트",
+          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 2290억 (OK)",
           "endstage": false,
           "price": 18550.0
         },
         {
-          "ticker": "012860",
-          "name": "모베이스전자",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 294억 (OK)",
+          "ticker": "456010",
+          "name": "아이씨티케이",
+          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 331억 (OK)",
           "endstage": false,
-          "price": 2455.0
-        },
-        {
-          "ticker": "158430",
-          "name": "아톤",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 690억 (OK)",
-          "endstage": false,
-          "price": 6510.0
-        },
-        {
-          "ticker": "475400",
-          "name": "씨메스로보틱스",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 101억 (OK)",
-          "endstage": false,
-          "price": 24150.0
-        },
-        {
-          "ticker": "056360",
-          "name": "코위버",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 30억 (OK)",
-          "endstage": false,
-          "price": 6060.0
-        }
-      ],
-      "20261120": [
-        {
-          "ticker": "208640",
-          "name": "썸에이지",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20>60); 거래대금 32억 (OK)",
-          "endstage": false,
-          "price": 1276.0
+          "price": 23200.0
         }
       ],
       "20261118": [
@@ -100,13 +135,6 @@
           "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 488억 (OK)",
           "endstage": false,
           "price": 231000.0
-        },
-        {
-          "ticker": "250930",
-          "name": "예선테크",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 33억 (OK)",
-          "endstage": false,
-          "price": 1424.0
         }
       ],
       "20261117": [
@@ -126,308 +154,293 @@
           "endstage": false,
           "price": 229000.0
         }
-      ],
-      "20261113": [
-        {
-          "ticker": "018260",
-          "name": "삼성에스디에스",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 649억 (OK)",
-          "endstage": false,
-          "price": 234500.0
-        },
-        {
-          "ticker": "250930",
-          "name": "예선테크",
-          "reason": "추세 반전 (일목구름 위, 5>20, MACD+, 20<60(초입)); 거래대금 66억 (OK)",
-          "endstage": false,
-          "price": 1339.0
-        }
       ]
     }
   },
   "charts": {
-    "012860": "charts_interactive/2026-11-30-012860.html",
-    "018260": "charts_interactive/2026-11-30-018260.html",
-    "056360": "charts_interactive/2026-11-30-056360.html",
-    "158430": "charts_interactive/2026-11-30-158430.html",
-    "203650": "charts_interactive/2026-11-30-203650.html",
-    "208640": "charts_interactive/2026-11-30-208640.html",
-    "250930": "charts_interactive/2026-11-30-250930.html",
-    "356680": "charts_interactive/2026-11-30-356680.html",
-    "475400": "charts_interactive/2026-11-30-475400.html"
+    "018260": "charts_interactive/2026-12-01-018260.html",
+    "030520": "charts_interactive/2026-12-01-030520.html",
+    "069540": "charts_interactive/2026-12-01-069540.html",
+    "082270": "charts_interactive/2026-12-01-082270.html",
+    "085620": "charts_interactive/2026-12-01-085620.html",
+    "115500": "charts_interactive/2026-12-01-115500.html",
+    "203650": "charts_interactive/2026-12-01-203650.html",
+    "356680": "charts_interactive/2026-12-01-356680.html",
+    "452190": "charts_interactive/2026-12-01-452190.html",
+    "456010": "charts_interactive/2026-12-01-456010.html"
   },
   "market": {
     "new_highs": [],
     "sectors_up": [
       {
-        "code": "0013",
-        "name": "전기·전자",
-        "index": 79873.69,
-        "change_pct": 8.56,
-        "volume": 58048
-      },
-      {
         "code": "0025",
         "name": "보험",
-        "index": 41194.02,
-        "change_pct": 7.34,
-        "volume": 5306
+        "index": 42805.14,
+        "change_pct": 3.91,
+        "volume": 7300
       },
       {
-        "code": "0027",
-        "name": "제조",
-        "index": 14905.96,
-        "change_pct": 6.95,
-        "volume": 128843
+        "code": "0012",
+        "name": "기계·장비",
+        "index": 2105.73,
+        "change_pct": 3.1,
+        "volume": 22933
+      },
+      {
+        "code": "0021",
+        "name": "금융",
+        "index": 963.27,
+        "change_pct": 2.34,
+        "volume": 35861
+      },
+      {
+        "code": "0018",
+        "name": "건설",
+        "index": 115.3,
+        "change_pct": 1.86,
+        "volume": 10206
+      },
+      {
+        "code": "0013",
+        "name": "전기·전자",
+        "index": 80976.71,
+        "change_pct": 1.38,
+        "volume": 51438
       },
       {
         "code": "2283",
         "name": "코스피 200 기후변화지수",
-        "index": 3619.21,
-        "change_pct": 6.72,
-        "volume": 133238
-      },
-      {
-        "code": "0002",
-        "name": "대형주",
-        "index": 5633.48,
-        "change_pct": 6.67,
-        "volume": 113094
-      },
-      {
-        "code": "2180",
-        "name": "코스피 200 ESG 지수",
-        "index": 1076.7,
-        "change_pct": 6.61,
-        "volume": 105734
+        "index": 3667.95,
+        "change_pct": 1.35,
+        "volume": 123055
       }
     ],
     "sectors_down": [
       {
         "code": "0503",
         "name": "VKOSPI",
-        "index": 53.06,
-        "change_pct": -11.12,
+        "index": 51.02,
+        "change_pct": -3.84,
         "volume": 0
-      },
-      {
-        "code": "0028",
-        "name": "부동산",
-        "index": 761.84,
-        "change_pct": -1.17,
-        "volume": 2792
-      },
-      {
-        "code": "0005",
-        "name": "음식료·담배",
-        "index": 4691.51,
-        "change_pct": -0.31,
-        "volume": 2139
-      },
-      {
-        "code": "0009",
-        "name": "제약",
-        "index": 16039.12,
-        "change_pct": -0.22,
-        "volume": 5305
       },
       {
         "code": "0030",
         "name": "오락·문화",
-        "index": 884.43,
-        "change_pct": 0.03,
-        "volume": 2477
+        "index": 855.98,
+        "change_pct": -3.22,
+        "volume": 7218
       },
       {
-        "code": "0010",
-        "name": "비금속",
-        "index": 3123.97,
-        "change_pct": 0.26,
-        "volume": 1099
+        "code": "0006",
+        "name": "섬유·의류",
+        "index": 201.92,
+        "change_pct": -1.43,
+        "volume": 10713
+      },
+      {
+        "code": "0026",
+        "name": "일반서비스",
+        "index": 1393.41,
+        "change_pct": -1.35,
+        "volume": 7222
+      },
+      {
+        "code": "0009",
+        "name": "제약",
+        "index": 15826.54,
+        "change_pct": -1.33,
+        "volume": 5508
+      },
+      {
+        "code": "0005",
+        "name": "음식료·담배",
+        "index": 4637.42,
+        "change_pct": -1.15,
+        "volume": 2338
       }
     ],
     "foreign_buy": [
       {
-        "ticker": "000660",
-        "name": "SK하이닉스",
-        "price": 1240000.0,
-        "change_pct": 11.71,
-        "net_qty": 738000,
-        "frgn_net_value": 915120,
-        "orgn_net_value": -173600
-      },
-      {
         "ticker": "005930",
         "name": "삼성전자",
-        "price": 190800.0,
-        "change_pct": 6.53,
-        "net_qty": 3127000,
-        "frgn_net_value": 596632,
-        "orgn_net_value": -18317
+        "price": 192500.0,
+        "change_pct": 0.42,
+        "net_qty": 2189000,
+        "frgn_net_value": 421383,
+        "orgn_net_value": -30223
       },
       {
-        "ticker": "009150",
-        "name": "삼성전기",
-        "price": 916000.0,
-        "change_pct": 11.57,
-        "net_qty": 242000,
-        "frgn_net_value": 221672,
-        "orgn_net_value": 23816
+        "ticker": "105560",
+        "name": "KB금융",
+        "price": 149800.0,
+        "change_pct": 3.03,
+        "net_qty": 199000,
+        "frgn_net_value": 29810,
+        "orgn_net_value": -2996
       },
       {
-        "ticker": "298040",
-        "name": "효성중공업",
-        "price": 1879000.0,
-        "change_pct": 8.99,
-        "net_qty": 16000,
-        "frgn_net_value": 30064,
-        "orgn_net_value": 1879
+        "ticker": "278470",
+        "name": "에이피알",
+        "price": 325000.0,
+        "change_pct": 6.04,
+        "net_qty": 65000,
+        "frgn_net_value": 21125,
+        "orgn_net_value": 10075
       },
       {
-        "ticker": "068270",
-        "name": "셀트리온",
-        "price": 221500.0,
-        "change_pct": 0.23,
-        "net_qty": 97000,
-        "frgn_net_value": 21486,
-        "orgn_net_value": 3101
+        "ticker": "005380",
+        "name": "현대차",
+        "price": 278500.0,
+        "change_pct": -1.24,
+        "net_qty": 71000,
+        "frgn_net_value": 19774,
+        "orgn_net_value": -8355
       },
       {
         "ticker": "034730",
         "name": "SK",
-        "price": 523000.0,
-        "change_pct": 9.64,
-        "net_qty": 37000,
-        "frgn_net_value": 19351,
-        "orgn_net_value": 2615
+        "price": 544000.0,
+        "change_pct": 3.23,
+        "net_qty": 28000,
+        "frgn_net_value": 15232,
+        "orgn_net_value": 6528
       },
       {
-        "ticker": "000810",
-        "name": "삼성화재",
-        "price": 552000.0,
-        "change_pct": 5.34,
-        "net_qty": 34000,
-        "frgn_net_value": 18768,
+        "ticker": "277810",
+        "name": "레인보우로보틱스",
+        "price": 579000.0,
+        "change_pct": 1.05,
+        "net_qty": 24000,
+        "frgn_net_value": 13896,
+        "orgn_net_value": 4053
+      },
+      {
+        "ticker": "298040",
+        "name": "효성중공업",
+        "price": 1979000.0,
+        "change_pct": 4.43,
+        "net_qty": 7000,
+        "frgn_net_value": 13853,
         "orgn_net_value": 0
-      },
-      {
-        "ticker": "007660",
-        "name": "이수페타시스",
-        "price": 75900.0,
-        "change_pct": 10.96,
-        "net_qty": 241000,
-        "frgn_net_value": 18292,
-        "orgn_net_value": 3188
-      },
-      {
-        "ticker": "086790",
-        "name": "하나금융지주",
-        "price": 118600.0,
-        "change_pct": 0.34,
-        "net_qty": 134000,
-        "frgn_net_value": 15892,
-        "orgn_net_value": -4151
       },
       {
         "ticker": "055550",
         "name": "신한지주",
-        "price": 85300.0,
-        "change_pct": 1.67,
-        "net_qty": 185000,
-        "frgn_net_value": 15781,
-        "orgn_net_value": -427
+        "price": 87000.0,
+        "change_pct": 1.87,
+        "net_qty": 151000,
+        "frgn_net_value": 13137,
+        "orgn_net_value": 3567
+      },
+      {
+        "ticker": "064400",
+        "name": "LG씨엔에스",
+        "price": 75300.0,
+        "change_pct": 0.8,
+        "net_qty": 168000,
+        "frgn_net_value": 12650,
+        "orgn_net_value": 0
+      },
+      {
+        "ticker": "042700",
+        "name": "한미반도체",
+        "price": 171900.0,
+        "change_pct": 2.38,
+        "net_qty": 72000,
+        "frgn_net_value": 12377,
+        "orgn_net_value": 3094
       }
     ],
     "inst_buy": [
       {
-        "ticker": "039490",
-        "name": "키움증권",
-        "price": 256000.0,
-        "change_pct": 9.87,
-        "net_qty": 95000,
-        "frgn_net_value": -35328,
-        "orgn_net_value": 24320
+        "ticker": "402340",
+        "name": "SK스퀘어",
+        "price": 794000.0,
+        "change_pct": 3.12,
+        "net_qty": 39000,
+        "frgn_net_value": -77812,
+        "orgn_net_value": 30966
+      },
+      {
+        "ticker": "007660",
+        "name": "이수페타시스",
+        "price": 77800.0,
+        "change_pct": 3.05,
+        "net_qty": 215000,
+        "frgn_net_value": -1712,
+        "orgn_net_value": 16727
       },
       {
         "ticker": "009150",
         "name": "삼성전기",
-        "price": 916000.0,
-        "change_pct": 11.57,
-        "net_qty": 26000,
-        "frgn_net_value": 221672,
-        "orgn_net_value": 23816
+        "price": 937000.0,
+        "change_pct": 2.4,
+        "net_qty": 14000,
+        "frgn_net_value": -18740,
+        "orgn_net_value": 13118
       },
       {
-        "ticker": "402340",
-        "name": "SK스퀘어",
-        "price": 772000.0,
-        "change_pct": 12.37,
-        "net_qty": 30000,
-        "frgn_net_value": -5404,
-        "orgn_net_value": 23160
+        "ticker": "031980",
+        "name": "피에스케이홀딩스",
+        "price": 148100.0,
+        "change_pct": -0.2,
+        "net_qty": 78000,
+        "frgn_net_value": -5332,
+        "orgn_net_value": 11552
       },
       {
-        "ticker": "006800",
-        "name": "미래에셋증권",
-        "price": 25150.0,
-        "change_pct": 8.64,
-        "net_qty": 679000,
-        "frgn_net_value": -20195,
-        "orgn_net_value": 17077
+        "ticker": "010140",
+        "name": "삼성중공업",
+        "price": 16110.0,
+        "change_pct": 6.69,
+        "net_qty": 691000,
+        "frgn_net_value": -16029,
+        "orgn_net_value": 11132
       },
       {
-        "ticker": "032830",
-        "name": "삼성생명",
-        "price": 260000.0,
-        "change_pct": 10.4,
-        "net_qty": 40000,
-        "frgn_net_value": 2080,
-        "orgn_net_value": 10400
+        "ticker": "034020",
+        "name": "두산에너빌리티",
+        "price": 48500.0,
+        "change_pct": 3.63,
+        "net_qty": 219000,
+        "frgn_net_value": -18721,
+        "orgn_net_value": 10622
+      },
+      {
+        "ticker": "003670",
+        "name": "포스코퓨처엠",
+        "price": 184300.0,
+        "change_pct": 0.82,
+        "net_qty": 57000,
+        "frgn_net_value": 369,
+        "orgn_net_value": 10505
+      },
+      {
+        "ticker": "278470",
+        "name": "에이피알",
+        "price": 325000.0,
+        "change_pct": 6.04,
+        "net_qty": 31000,
+        "frgn_net_value": 21125,
+        "orgn_net_value": 10075
       },
       {
         "ticker": "016360",
         "name": "삼성증권",
-        "price": 81900.0,
-        "change_pct": 9.64,
-        "net_qty": 106000,
-        "frgn_net_value": -7944,
-        "orgn_net_value": 8681
+        "price": 83400.0,
+        "change_pct": 2.84,
+        "net_qty": 115000,
+        "frgn_net_value": -334,
+        "orgn_net_value": 9591
       },
       {
-        "ticker": "071050",
-        "name": "한국금융지주",
-        "price": 157500.0,
-        "change_pct": 10.14,
-        "net_qty": 45000,
-        "frgn_net_value": -8663,
-        "orgn_net_value": 7088
-      },
-      {
-        "ticker": "000150",
-        "name": "두산",
-        "price": 641000.0,
-        "change_pct": 13.05,
-        "net_qty": 10000,
-        "frgn_net_value": -641,
-        "orgn_net_value": 6410
-      },
-      {
-        "ticker": "053800",
-        "name": "안랩",
-        "price": 176500.0,
-        "change_pct": 1.15,
-        "net_qty": 34000,
-        "frgn_net_value": 10590,
-        "orgn_net_value": 6001
-      },
-      {
-        "ticker": "323410",
-        "name": "카카오뱅크",
-        "price": 22700.0,
-        "change_pct": 0.89,
-        "net_qty": 236000,
-        "frgn_net_value": 6447,
-        "orgn_net_value": 5357
+        "ticker": "010120",
+        "name": "LS ELECTRIC",
+        "price": 140200.0,
+        "change_pct": 6.53,
+        "net_qty": 58000,
+        "frgn_net_value": -6169,
+        "orgn_net_value": 8132
       }
     ]
   }
