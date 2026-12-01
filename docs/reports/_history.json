@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-02",
+    "time": "06:30",
+    "mode": "us_morning",
+    "url": "reports/2026-12-02-us.html",
+    "summary": "S&P500 7,404(+0.81%) · 나스닥 24,800(+1.31%). 강세 섹터: 반도체, 태양광/신재생, 기술/IT.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
     "date": "2026-12-01",
     "time": "23:40",
     "mode": "us_intraday",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-11-21-us.html",
     "summary": "S&P500 6,910(-3.70%) · 나스닥 22,618(-5.28%). 강세 섹터: 헬스케어/바이오, 에너지, 금융.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-20",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-11-20-us-mid.html",
-    "summary": "금일 미국 증시는 다우 지수가 49,312.11(+0.44%)로 상승 마감했으나, AI 관련 우려 심화로 나스닥(-1.36%), S&P500(-0.47%), 필라델피아반도체(-4.11%) 지수는 큰 폭으로 하락하며 혼조세를 보였습니다. 헬스케어(+0.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
