@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-01",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-01-us-mid.html",
+    "summary": "미국 증시는 젠슨 황 엔비디아 CEO의 청문회 증언을 앞두고 AI 기술주 회복세가 나타나며 S&P500(+0.31%)과 나스닥(+0.12%)은 상승 마감했으나 다우(-0.03%)는 보합권에서 미세 하락했습니다. 필라델피아반도체지수(+1.31%)의 반등",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-01",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-01-us-pre.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-11-20-us-mid.html",
     "summary": "금일 미국 증시는 다우 지수가 49,312.11(+0.44%)로 상승 마감했으나, AI 관련 우려 심화로 나스닥(-1.36%), S&P500(-0.47%), 필라델피아반도체(-4.11%) 지수는 큰 폭으로 하락하며 혼조세를 보였습니다. 헬스케어(+0.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-20",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-11-20-us-pre.html",
-    "summary": "현재 미국 개장 전 프리장 시장은 엔트로픽 IPO 악재와 AI 수익성에 대한 우려가 해소되지 못하며 기술주 중심의 뚜렷한 약세 분위기가 이어지고 있습니다. 나스닥 선물(-0.96%)과 S&P500 선물(-0.49%)이 하락세를 보이는 가운데 반도체(-",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
