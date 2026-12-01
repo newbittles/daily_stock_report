@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-01",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-01-pre.html",
+    "summary": "코스피 5,325.9(+2.01%) · 코스닥 741.3(+0.65%). 강세 테마: 생명보험, 고체산화물 연료전지(SOFC), 요소수.",
+    "kospi_pct": 2.01,
+    "kosdaq_pct": 0.65
+  },
+  {
+    "date": "2026-12-01",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-01-us-after.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,848.4(-5.63%) · 코스닥 644.1(-5.95%). 강세 테마: 겨울, 항공/저가 항공사(LCC), 음식료업종.",
     "kospi_pct": -5.63,
     "kosdaq_pct": -5.95
-  },
-  {
-    "date": "2026-11-20",
-    "time": "13:00",
-    "mode": "us_afterhours",
-    "url": "reports/2026-11-20-us-after.html",
-    "summary": "S&P500 7,176(-2.02%) · 나스닥 23,879(-2.25%). 강세 섹터: 에너지, 금융, 방산/우주항공.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
