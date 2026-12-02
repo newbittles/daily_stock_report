@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-02",
+    "time": "09:15",
+    "mode": "kr_open",
+    "url": "reports/2026-12-02-kr-open.html",
+    "summary": "코스피 5,424.8(+2.65%) · 코스닥 746.7(+2.05%). 강세 테마: 전선, 고체산화물 연료전지(SOFC), 온디바이스 AI.",
+    "kospi_pct": 2.65,
+    "kosdaq_pct": 2.05
+  },
+  {
+    "date": "2026-12-02",
     "time": "08:05",
     "mode": "kr_premarket",
     "url": "reports/2026-12-02-kr-pre.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,753.2(-2.40%) · 코스닥 645.5(-0.02%). 강세 테마: 3D 프린터, 김밥(냉동김밥 등), 고체산화물 연료전지(SOFC).",
     "kospi_pct": -2.4,
     "kosdaq_pct": -0.02
-  },
-  {
-    "date": "2026-11-23",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-11-23-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
