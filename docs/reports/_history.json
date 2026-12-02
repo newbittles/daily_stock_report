@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-03",
+    "time": "06:30",
+    "mode": "us_morning",
+    "url": "reports/2026-12-03-us.html",
+    "summary": "S&P500 7,401(-0.04%) · 나스닥 24,689(-0.45%). 강세 섹터: 헬스케어/바이오, 에너지, 방산/우주항공.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
     "date": "2026-12-02",
     "time": "23:40",
     "mode": "us_intraday",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-11-24",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-11-24-us.html",
-    "summary": "S&P500 7,237(+4.73%) · 나스닥 24,090(+6.51%). 강세 섹터: 반도체, 기술/IT, 2차전지/리튬.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
