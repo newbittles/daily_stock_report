@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-02",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-02-us-mid.html",
+    "summary": "간밤 미국 증시는 엔비디아(-3.72%)를 필두로 한 AI 랠리 부담과 반도체 약세로 나스닥(-0.89%)과 S&P500(-0.28%)은 하락했으나 다우 지수(+0.35%)는 상승하며 혼조세를 보였습니다. 헬스케어(+2.06%)와 방산(+1.22%),",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-02",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-02-us-pre.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-11-24-us.html",
     "summary": "S&P500 7,237(+4.73%) · 나스닥 24,090(+6.51%). 강세 섹터: 반도체, 기술/IT, 2차전지/리튬.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-23",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-11-23-us-mid.html",
-    "summary": "S&P500 7,168(+3.60%) · 나스닥 23,870(+5.38%). 강세 섹터: 반도체, 기술/IT, 태양광/신재생.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
