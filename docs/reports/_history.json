@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-02",
+    "time": "13:00",
+    "mode": "us_afterhours",
+    "url": "reports/2026-12-02-us-after.html",
+    "summary": "S&P500 7,404(+0.81%) · 나스닥 24,800(+1.31%). 강세 섹터: 반도체, 태양광/신재생, 기술/IT.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-02",
     "time": "11:40",
     "mode": "midday",
     "url": "reports/2026-12-02-midday.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,748.4(-2.50%) · 코스닥 644.5(-0.18%). 강세 테마: 로봇(산업용/협동로봇 등), 3D 프린터, 고체산화물 연료전지(SOFC).",
     "kospi_pct": -2.5,
     "kosdaq_pct": -0.18
-  },
-  {
-    "date": "2026-11-23",
-    "time": "11:40",
-    "mode": "midday",
-    "url": "reports/2026-11-23-midday.html",
-    "summary": "코스피 4,603.2(-5.48%) · 코스닥 620.4(-3.92%). 강세 테마: 교육/온라인 교육, 육계, 여행.",
-    "kospi_pct": -5.48,
-    "kosdaq_pct": -3.92
   }
 ]
