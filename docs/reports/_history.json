@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-03",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-03-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-03",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-03-us.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,978.1(+5.72%) · 코스닥 662.9(+4.32%). 강세 테마: S7(삼성전자/SK하이닉스 등), MLCC(적층세라믹콘덴서), 소캠(SOCAMM).",
     "kospi_pct": 5.72,
     "kosdaq_pct": 4.32
-  },
-  {
-    "date": "2026-11-24",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-11-24-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
