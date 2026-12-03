@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-03",
+    "time": "13:00",
+    "mode": "us_afterhours",
+    "url": "reports/2026-12-03-us-after.html",
+    "summary": "금일 미국 증시는 젠슨 황 엔비디아 CEO의 상원 청문회 출석 이슈와 연준 정책 경계감으로 반도체 지수(-2.59%)와 나스닥(-0.45%)이 하락했으나, 다우 지수는 0.63% 상승하며 혼조세로 마감했습니다. 헬스케어(+1.69%), 에너지(+0.8",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-03",
     "time": "11:40",
     "mode": "midday",
     "url": "reports/2026-12-03-midday.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,049.1(+7.23%) · 코스닥 670.0(+5.44%). 강세 테마: MLCC(적층세라믹콘덴서), 피지컬 AI/휴머노이드 로봇, 자동차 대표주.",
     "kospi_pct": 7.23,
     "kosdaq_pct": 5.44
-  },
-  {
-    "date": "2026-11-24",
-    "time": "13:00",
-    "mode": "us_afterhours",
-    "url": "reports/2026-11-24-us-after.html",
-    "summary": "S&P500 7,237(+4.73%) · 나스닥 24,090(+6.51%). 강세 섹터: 반도체, 기술/IT, 2차전지/리튬.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
