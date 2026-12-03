@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-03",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-03-us-pre.html",
+    "summary": "현재 프리장에서 나스닥 선물(-0.82%)과 S&P500 선물(-0.53%)이 하락하며 주요 기술주 중심의 약세 분위기가 형성되어 있습니다. 엔비디아(-1.60%), 메타(-1.41%), 테슬라(-1.25%) 등 주요 빅테크 종목들이 일제히 약세를 보",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-03",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-03-post.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-11-24-us-mid.html",
     "summary": "금일 미국 증시는 엔비디아(-5.60%)와 AMD(-7.43%) 등 주요 반도체 종목들의 약세로 필라델피아 반도체 지수가 -6.69% 급락하면서 나스닥(-1.81%)과 S&P500(-1.02%) 지수가 하락 마감했습니다. 시장 전반에서 AI 관련 기술",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-24",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-11-24-us-pre.html",
-    "summary": "S&P500 선물 7,176(-1.23%) · 나스닥 선물 26,302(-1.91%). 강세 섹터: 2차전지/리튬, 헬스케어/바이오, 에너지.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
