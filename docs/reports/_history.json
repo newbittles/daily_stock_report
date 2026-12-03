@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-03",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-03-us-mid.html",
+    "summary": "미국 증시는 비트코인 급락 우려와 금융 섹터 약세 영향으로 다우(-0.85%), S&P500(-0.58%), 나스닥(-0.35%) 모두 하락 마감했습니다. 주요 지수 하락에도 불구하고 AMD(+3.54%) 등의 강세로 필라델피아 반도체 지수(+1.55",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-03",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-03-us-pre.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-11-25-us.html",
     "summary": "S&P500 7,201(-0.50%) · 나스닥 23,734(-1.48%). 강세 섹터: 헬스케어/바이오, 에너지, 금융.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-24",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-11-24-us-mid.html",
-    "summary": "금일 미국 증시는 엔비디아(-5.60%)와 AMD(-7.43%) 등 주요 반도체 종목들의 약세로 필라델피아 반도체 지수가 -6.69% 급락하면서 나스닥(-1.81%)과 S&P500(-1.02%) 지수가 하락 마감했습니다. 시장 전반에서 AI 관련 기술",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
