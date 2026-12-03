@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-04",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-04-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-04",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-04-us.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,750.5(-5.11%) · 코스닥 641.1(-3.72%). 강세 테마: 의료AI, 여행, 화장품.",
     "kospi_pct": -5.11,
     "kosdaq_pct": -3.72
-  },
-  {
-    "date": "2026-11-25",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-11-25-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
