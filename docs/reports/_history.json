@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-04",
+    "time": "16:00",
+    "mode": "post_close",
+    "url": "reports/2026-12-04-post.html",
+    "summary": "코스피 5,241.6(-5.01%) · 코스닥 711.4(-5.92%). 강세 테마: 양자암호/양자컴퓨팅, 유심(USIM), 초전도체.",
+    "kospi_pct": -5.01,
+    "kosdaq_pct": -5.92
+  },
+  {
+    "date": "2026-12-04",
     "time": "14:50",
     "mode": "pre_close",
     "url": "reports/2026-12-04-pre.html",
@@ -529,14 +538,5 @@
     "summary": "S&P500 선물 7,078(-1.26%) · 나스닥 선물 25,521(-1.70%). 강세 섹터: 헬스케어/바이오, 에너지, 금융.",
     "kospi_pct": null,
     "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-25",
-    "time": "16:00",
-    "mode": "post_close",
-    "url": "reports/2026-11-25-post.html",
-    "summary": "코스피 4,697.5(-6.16%) · 코스닥 650.6(-2.29%). 강세 테마: 홈쇼핑, 마이데이터, 보안주(정보).",
-    "kospi_pct": -6.16,
-    "kosdaq_pct": -2.29
   }
 ]
