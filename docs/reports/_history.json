@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-04",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-04-us-pre.html",
+    "summary": "프리장 미국 증시는 OpenAI의 내부 실적 목표 미달 보도로 AI 수익성 우려가 재부각되며 반도체와 IT 기술주를 중심으로 약세 분위기가 짙어지고 있습니다. 기술주 약세 속에서도 태양광(+1.78%), 2차전지(+1.57%), 헬스케어(+0.89%)",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-04",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-04-post.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-11-25-us-mid.html",
     "summary": "S&P500 7,004(-2.76%) · 나스닥 22,792(-3.97%). 강세 섹터: 에너지, 금융, 헬스케어/바이오.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-25",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-11-25-us-pre.html",
-    "summary": "S&P500 선물 7,078(-1.26%) · 나스닥 선물 25,521(-1.70%). 강세 섹터: 헬스케어/바이오, 에너지, 금융.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
