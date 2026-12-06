@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-07",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-07-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
     "date": "2026-12-05",
     "time": "06:30",
     "mode": "us_morning",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,759.6(+1.32%) · 코스닥 667.6(+2.61%). 강세 테마: 스페이스X(SpaceX), 우주항공산업(누리호/인공위성 등), 2차전지(생산).",
     "kospi_pct": 1.32,
     "kosdaq_pct": 2.61
-  },
-  {
-    "date": "2026-11-26",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-11-26-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
