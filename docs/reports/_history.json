@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-07",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-07-pre.html",
+    "summary": "코스피와 코스닥이 반도체 대형주 약세로 하락 흐름을 보이는 가운데, 사이버 보안, 양자암호, 귀금속 관련 테마가 뚜렷한 강세를 나타내고 있습니다.",
+    "kospi_pct": -0.4,
+    "kosdaq_pct": -0.75
+  },
+  {
+    "date": "2026-12-07",
     "time": "11:40",
     "mode": "midday",
     "url": "reports/2026-12-07-midday.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,759.2(+1.31%) · 코스닥 664.1(+2.06%). 강세 테마: 스페이스X(SpaceX), 우주항공산업(누리호/인공위성 등), 우주태양광(페로브스카이트 등).",
     "kospi_pct": 1.31,
     "kosdaq_pct": 2.06
-  },
-  {
-    "date": "2026-11-26",
-    "time": "13:00",
-    "mode": "us_afterhours",
-    "url": "reports/2026-11-26-us-after.html",
-    "summary": "S&P500 7,183(-0.25%) · 나스닥 23,586(-0.62%). 강세 섹터: 태양광/신재생, 방산/우주항공, 에너지.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
