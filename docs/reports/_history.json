@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-08",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-08-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-08",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-08-us.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,845.4(+2.85%) · 코스닥 693.0(+5.69%). 강세 테마: 면역항암제, 유심(USIM), 딥페이크(deepfake).",
     "kospi_pct": 2.85,
     "kosdaq_pct": 5.69
-  },
-  {
-    "date": "2026-11-27",
-    "time": "09:15",
-    "mode": "kr_open",
-    "url": "reports/2026-11-27-kr-open.html",
-    "summary": "코스피 4,730.5(+0.41%) · 코스닥 674.8(+2.90%). 강세 테마: 로봇(산업용/협동로봇 등), 딥페이크(deepfake), 피지컬 AI/휴머노이드 로봇.",
-    "kospi_pct": 0.41,
-    "kosdaq_pct": 2.9
   }
 ]
