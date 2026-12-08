@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-09",
+    "time": "06:30",
+    "mode": "us_morning",
+    "url": "reports/2026-12-09-us.html",
+    "summary": "S&P500 7,257(+0.48%) · 나스닥 24,026(+0.84%). 강세 섹터: 기술/IT, 2차전지/리튬, 방산/우주항공.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
     "date": "2026-12-08",
     "time": "23:40",
     "mode": "us_intraday",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,065.8(+3.05%) · 코스닥 719.4(+1.46%). 강세 테마: 양자암호/양자컴퓨팅, 유심(USIM), 탈 플라스틱(친환경/생분해성 등).",
     "kospi_pct": 3.05,
     "kosdaq_pct": 1.46
-  },
-  {
-    "date": "2026-11-30",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-11-30-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
