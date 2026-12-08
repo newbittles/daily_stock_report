@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-08",
+    "time": "16:00",
+    "mode": "post_close",
+    "url": "reports/2026-12-08-post.html",
+    "summary": "코스피 5,328.4(+2.00%) · 코스닥 729.5(+3.15%). 강세 테마: AI 챗봇(챗GPT 등), 2차전지(나트륨이온), 2차전지(전고체).",
+    "kospi_pct": 2.0,
+    "kosdaq_pct": 3.15
+  },
+  {
+    "date": "2026-12-08",
     "time": "14:50",
     "mode": "pre_close",
     "url": "reports/2026-12-08-pre.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-11-27-us-mid.html",
     "summary": "S&P500 7,232(+0.69%) · 나스닥 23,772(+0.81%). 강세 섹터: 태양광/신재생, 2차전지/리튬, 에너지.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-27",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-11-27-us-pre.html",
-    "summary": "S&P500 선물 7,309(+1.97%) · 나스닥 선물 26,662(+2.70%). 강세 섹터: 반도체, 2차전지/리튬, 기술/IT.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
