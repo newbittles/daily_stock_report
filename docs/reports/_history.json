@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-08",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-08-us-pre.html",
+    "summary": "현재 프리장 시장은 직전 정규장의 기술주 급락 이후 반도체와 대형 IT 종목 중심으로 저가 매수세가 유입되며 S&P500 선물(+0.16%)과 나스닥 선물(+0.05%)이 상승 전환을 시도하는 혼조세 분위기입니다. 엔비디아(+1.15%), AMD(+2",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-08",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-08-post.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-11-28-us.html",
     "summary": "S&P500 7,297(+1.60%) · 나스닥 24,130(+2.31%). 강세 섹터: 태양광/신재생, 반도체, 2차전지/리튬.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-27",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-11-27-us-mid.html",
-    "summary": "S&P500 7,232(+0.69%) · 나스닥 23,772(+0.81%). 강세 섹터: 태양광/신재생, 2차전지/리튬, 에너지.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
