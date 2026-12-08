@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-08",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-08-us-mid.html",
+    "summary": "금일 미국 증시는 연준(Fed) 회의를 앞둔 관망세 속에서도 반도체와 AI 관련 기술주의 반등에 힘입어 다우(+0.31%), S&P500(+0.39%), 나스닥(+0.63%) 모두 상승 마감했습니다. 기술/IT(+1.42%) 섹터와 필라델피아 반도체 ",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-08",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-08-us-pre.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-11-28",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-11-28-us.html",
-    "summary": "S&P500 7,297(+1.60%) · 나스닥 24,130(+2.31%). 강세 섹터: 태양광/신재생, 반도체, 2차전지/리튬.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
