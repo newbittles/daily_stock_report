@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-08",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-08-pre.html",
+    "summary": "코스피와 코스닥 양 지수가 1~2%대 상승하며 장 초반 하락세를 딛고 강한 기술적 반등을 나타내고 있습니다.",
+    "kospi_pct": 1.49,
+    "kosdaq_pct": 2.31
+  },
+  {
+    "date": "2026-12-08",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-08-us-after.html",
@@ -529,14 +538,5 @@
     "summary": "S&P500 선물 7,309(+1.97%) · 나스닥 선물 26,662(+2.70%). 강세 섹터: 반도체, 2차전지/리튬, 기술/IT.",
     "kospi_pct": null,
     "kosdaq_pct": null
-  },
-  {
-    "date": "2026-11-27",
-    "time": "16:00",
-    "mode": "post_close",
-    "url": "reports/2026-11-27-post.html",
-    "summary": "코스피 4,915.7(+4.34%) · 코스닥 709.0(+8.13%). 강세 테마: 면역항암제, 통신장비, 2차전지(나트륨이온).",
-    "kospi_pct": 4.34,
-    "kosdaq_pct": 8.13
   }
 ]
