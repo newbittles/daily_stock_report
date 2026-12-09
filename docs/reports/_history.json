@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-10",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-10-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-10",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-10-us.html",
@@ -529,14 +538,5 @@
     "summary": "S&P500 7,345(+0.65%) · 나스닥 24,479(+1.45%). 강세 섹터: 반도체, 2차전지/리튬, 방산/우주항공.",
     "kospi_pct": null,
     "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-01",
-    "time": "11:40",
-    "mode": "midday",
-    "url": "reports/2026-12-01-midday.html",
-    "summary": "코스피 5,373.1(+2.91%) · 코스닥 744.8(+1.12%). 강세 테마: 요소수, 고체산화물 연료전지(SOFC), 탈 플라스틱(친환경/생분해성 등).",
-    "kospi_pct": 2.91,
-    "kosdaq_pct": 1.12
   }
 ]
