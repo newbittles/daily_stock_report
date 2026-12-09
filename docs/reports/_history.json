@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-09",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-09-us-mid.html",
+    "summary": "금일 미국 증시는 연준의 금리 결정을 앞둔 관망세 속에 S&P500(+0.03%)과 나스닥(+0.08%)은 소폭 상승하고 다우(-0.05%)는 하락하며 혼조세로 마감했습니다. 빅테크의 AI 투자 확대 기대감으로 필라델피아 반도체 지수(+1.86%)를 ",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-09",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-09-us-pre.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,286.5(+1.25%) · 코스닥 740.3(+0.51%). 강세 테마: 고체산화물 연료전지(SOFC), 탈 플라스틱(친환경/생분해성 등), 항공기부품.",
     "kospi_pct": 1.25,
     "kosdaq_pct": 0.51
-  },
-  {
-    "date": "2026-12-01",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-01-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
