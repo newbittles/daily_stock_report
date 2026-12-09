@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-09",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-09-us-pre.html",
+    "summary": "현재 프리장 시장은 연준의 금리 결정을 앞둔 경계감과 AI 섹터 불안감이 지속되며 기술주 중심의 약세 흐름을 보이고 있습니다. 지수 선물이 혼조세를 보이는 가운데 반도체(-1.89%)와 기술/IT(-1.36%) 섹터가 하락을 주도하고 있으며, 2차전지",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-09",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-09-post.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-01",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-01-us.html",
-    "summary": "미국 증시는 알파벳(+7.35%)을 비롯한 AI 관련주의 급등과 반도체 섹터(+2.86%)의 강세에 힘입어 나스닥(+1.45%)과 필라델피아 반도체 지수(+2.74%)를 중심으로 상승 마감했습니다. 11월 한 달간의 극심한 변동성을 뒤로하고 커뮤니케이",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
