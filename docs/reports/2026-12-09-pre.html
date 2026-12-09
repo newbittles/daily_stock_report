@@ -1,0 +1,1403 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>마감 전 시장 리포트 (종가베팅) — 2026-12-09</title>
+  <meta name="description" content="반도체 대형주의 약세로 코스피와 코스닥이 동반 하락하는 가운데, 토스 관련주와 제지, 로봇 등 개별 테마주 중심의 차별화 장세가 나타나고 있습니다.">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #0f172a;
+      --surface: #1e293b;
+      --surface2: #273449;
+      --border: #334155;
+      --text: #e2e8f0;
+      --text-dim: #94a3b8;
+      --text-mute: #64748b;
+      --accent: #60a5fa;
+      --green: #34d399;
+      --red: #f87171;
+      --yellow: #fbbf24;
+      --purple: #a78bfa;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 1rem;
+    }
+    .container { max-width: 980px; margin: 0 auto; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    /* Header */
+    .header {
+      padding: 1.5rem 0;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 1.5rem;
+    }
+    .header h1 { font-size: 1.5rem; color: var(--accent); margin-bottom: 0.25rem; }
+    .header .meta {
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .badge {
+      display: inline-block;
+      padding: 0.25rem 0.6rem;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      font-weight: 600;
+    }
+    .badge.pre { background: #fbbf2422; color: var(--yellow); border: 1px solid #fbbf2455; }
+    .badge.post { background: #60a5fa22; color: var(--accent); border: 1px solid #60a5fa55; }
+
+    /* Section */
+    section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1.25rem 1.5rem;
+      margin-bottom: 1rem;
+    }
+    section h2 {
+      font-size: 1.05rem;
+      color: var(--text-dim);
+      margin-bottom: 0.75rem;
+      font-weight: 600;
+      letter-spacing: -0.01em;
+    }
+    section h2 .icon { margin-right: 0.4rem; }
+
+    /* Indexes */
+    .indexes { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; }
+    .index-card {
+      background: var(--surface2);
+      border-radius: 8px;
+      padding: 1rem;
+      border-left: 3px solid var(--border);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+    }
+    .index-card.up { border-left-color: var(--green); }
+    .index-card.down { border-left-color: var(--red); }
+    .index-info { min-width: 0; }
+    .index-spark {
+      width: 100%;
+    }
+    .index-spark img { width: 100%; height: auto; object-fit: contain; border-radius: 4px; cursor: zoom-in; display: block; }
+    /* KM6(2026-06-14): 코스피/코스닥 라벨이 칸 안에서 줄바꿈돼 가시성 저하 → nowrap + 폰트·패딩 축소로 한 줄 고정 */
+    .supply-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; table-layout: fixed; }
+    .supply-table th, .supply-table td { padding: 0.45rem 0.25rem; text-align: right; border-bottom: 1px solid var(--border); white-space: nowrap; }
+    .supply-table th { color: var(--text-dim); font-weight: 600; font-size: 0.8rem; }
+    .supply-table th:first-child, .supply-table td.sup-mk { text-align: left; color: var(--text); font-weight: 700; }
+    .supply-table td { font-variant-numeric: tabular-nums; }
+    .supply-table td.sup-date { text-align: left; color: var(--text-dim); font-size: 0.8rem; }
+    @media (max-width: 380px) { .supply-table { font-size: 0.78rem; } .supply-table th, .supply-table td { padding: 0.4rem 0.15rem; } }
+    .supply-table tr.sup-daysep td { border-top: 2px solid var(--border); }
+    .lead-themes { margin-bottom: 0.75rem; line-height: 1.9; }
+    .lead-theme-chip { display: inline-block; background: #f59e0b22; color: #fbbf24; border: 1px solid #f59e0b55;
+      border-radius: 999px; padding: 0.15rem 0.6rem; margin: 0.15rem 0.3rem 0.15rem 0; font-size: 0.85rem; font-weight: 600; }
+    .index-name { font-size: 0.85rem; color: var(--text-dim); margin-bottom: 0.25rem; }
+    .index-value { font-size: 1.5rem; font-weight: 700; }
+    .index-change { font-size: 0.9rem; margin-top: 0.25rem; }
+    /* 등락률 텍스트: 상승=초록, 하락=빨강 (사용자 2026-06-05 변경) */
+    .up-text { color: var(--green); }
+    .down-text { color: var(--red); }
+
+    /* AI Summary */
+    .summary-box {
+      background: linear-gradient(135deg, #60a5fa15, #a78bfa15);
+      border: 1px solid #60a5fa44;
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 0.75rem;
+    }
+    .summary-box .label {
+      color: var(--accent);
+      font-size: 0.75rem;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      margin-bottom: 0.4rem;
+    }
+    .summary-box p { white-space: pre-wrap; }
+
+    /* Candidate picks */
+    .pick {
+      background: var(--surface2);
+      border-radius: 8px;
+      padding: 1rem 1.25rem;
+      margin-bottom: 0.75rem;
+      border-left: 3px solid var(--yellow);
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+    .pick.has-chart { grid-template-columns: 1fr 360px; }
+    .pick-body { min-width: 0; }
+    .pick-chart {
+      align-self: start;
+      background: #0f172a;
+      border-radius: 6px;
+      overflow: hidden;
+    }
+    .pick-chart img {
+      width: 100%;
+      height: auto;
+      display: block;
+      cursor: zoom-in;
+    }
+    .pick-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 0.5rem;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .pick-name { font-size: 1.1rem; font-weight: 700; }
+    .pick-meta-group { display: inline-flex; align-items: baseline; gap: 0.4rem; flex-wrap: wrap; }
+    .pick-ticker { color: var(--text-mute); font-size: 0.85rem; font-family: monospace; }
+    .pick-rationale { color: var(--text); margin-bottom: 0.5rem; }
+    .pick-risk {
+      color: var(--text-dim);
+      font-size: 0.85rem;
+      padding-top: 0.4rem;
+      border-top: 1px dashed var(--border);
+    }
+    .pick-risk::before { content: "⚠ "; color: var(--yellow); }
+
+    /* Theme peers */
+    .pick-theme {
+      background: #60a5fa15;
+      border: 1px solid #60a5fa33;
+      border-radius: 6px;
+      padding: 0.5rem 0.75rem;
+      margin-bottom: 0.5rem;
+      font-size: 0.83rem;
+    }
+    .pick-theme-name {
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 0.3rem;
+    }
+    .pick-theme-name::before { content: "🏷 "; }
+    .peer-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+    }
+    .peer-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.2rem 0.6rem;
+      font-size: 0.78rem;
+    }
+    .peer-chip .pct { font-family: monospace; font-weight: 700; }
+
+    /* Theme reason */
+    .theme-reason {
+      grid-column: 1 / -1;
+      font-size: 0.83rem;
+      color: var(--text-dim);
+      margin-top: 0.4rem;
+      padding-top: 0.4rem;
+      border-top: 1px dashed var(--border);
+      line-height: 1.5;
+    }
+    .theme-reason::before { content: "💡 "; }
+    .theme {
+      display: grid;
+      grid-template-columns: auto 1fr auto;
+      grid-template-areas: "rank info pct" "reason reason reason";
+      gap: 0.5rem 0.75rem;
+      align-items: center;
+      padding: 0.7rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .theme-rank { grid-area: rank; }
+    .theme-info { grid-area: info; }
+    .theme-pct { grid-area: pct; }
+    .theme-reason { grid-area: reason; }
+
+    /* Lightbox overlay for chart click */
+    .lightbox {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(0,0,0,0.92);
+      z-index: 100;
+      cursor: zoom-out;
+      padding: 1rem;
+      overflow: auto;
+    }
+    .lightbox.active { display: flex; align-items: flex-start; justify-content: center; }
+    .lightbox img { max-width: 100%; height: auto; }
+    /* AI 요약 버튼 + 모달 */
+    .ai-btn { background: rgba(96,165,250,0.15); color: var(--accent); border: 1px solid rgba(96,165,250,0.4);
+      border-radius: 6px; padding: 1px 7px; font-size: 0.72rem; cursor: pointer; margin-left: 5px; white-space: nowrap; }
+    .ai-btn:hover { background: rgba(96,165,250,0.32); }
+    .ai-modal { display: none; position: fixed; inset: 0; background: rgba(0,0,0,0.65); z-index: 100;
+      align-items: center; justify-content: center; padding: 1rem; }
+    .ai-modal.active { display: flex; }
+    .ai-modal-content { background: var(--surface); border: 1px solid var(--border); border-radius: 12px;
+      max-width: 460px; width: 100%; padding: 1.3rem 1.4rem; position: relative; }
+    .ai-modal-content h3 { margin-bottom: 0.7rem; font-size: 1.05rem; color: var(--text); }
+    .ai-modal-content .ai-body { line-height: 1.65; white-space: pre-line; color: var(--text); font-size: 0.92rem; }
+    .ai-modal-close { position: absolute; top: 0.7rem; right: 0.9rem; background: none; border: none;
+      color: var(--text-mute); font-size: 1.2rem; cursor: pointer; line-height: 1; }
+
+    /* Watchpoint */
+    .watch-list { list-style: none; padding: 0; }
+    .watch-list li {
+      padding: 0.6rem 0;
+      padding-left: 1.5rem;
+      position: relative;
+      border-bottom: 1px solid var(--border);
+    }
+    .watch-list li:last-child { border-bottom: none; }
+    .watch-list li::before {
+      content: "▸";
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-weight: 700;
+    }
+
+    /* Themes (base styles — grid-template-areas redefined above) */
+    .theme:last-child { border-bottom: none; }
+    .theme-rank {
+      width: 1.8rem;
+      height: 1.8rem;
+      border-radius: 50%;
+      background: var(--surface2);
+      display: grid;
+      place-items: center;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: var(--text-dim);
+    }
+    .theme-info .name { font-weight: 600; }
+    .theme-info .leads { font-size: 0.8rem; color: var(--text-dim); margin-top: 0.15rem; }
+    .theme-info .theme-why { font-size: 0.82rem; color: var(--text); margin-top: 0.3rem; line-height: 1.4; }
+    .strat-badge { font-size: 0.72rem; font-weight: 700; background: var(--accent); color: #fff; padding: 1px 6px; border-radius: 4px; }
+    .pick-sub { font-size: 0.82rem; color: var(--text-dim); margin-top: 0.2rem; }
+    .hl-bold { font-weight: 800; color: #e23b3b; }  /* 붉은색 볼드 (가시성) */
+    .theme-pct { font-weight: 700; font-size: 0.95rem; }
+
+    /* Stock tables */
+    .stock-list { display: flex; flex-direction: column; gap: 0.4rem; }
+    .stock-row {
+      display: grid;
+      grid-template-columns: 2rem 1fr auto auto;
+      gap: 0.6rem;
+      padding: 0.5rem 0;
+      align-items: center;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.9rem;
+    }
+    .stock-row:last-child { border-bottom: none; }
+    .stock-rank { color: var(--text-mute); font-family: monospace; }
+    .stock-name { font-weight: 500; }
+    .stock-name .ticker { color: var(--text-mute); font-size: 0.75rem; margin-left: 0.3rem; }
+    .stock-price { font-family: monospace; color: var(--text-dim); }
+    .stock-pct { font-family: monospace; font-weight: 700; min-width: 60px; text-align: right; }
+
+    /* Tabs for stock lists */
+    .tabs {
+      display: flex;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.5rem;
+    }
+    .tab {
+      padding: 0.4rem 0.85rem;
+      background: var(--surface2);
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      cursor: pointer;
+      color: var(--text-dim);
+      font-size: 0.85rem;
+    }
+    .tab.active { background: var(--accent); color: var(--bg); border-color: var(--accent); }
+    .tab-pane { display: none; }
+    .tab-pane.active { display: block; }
+
+    /* News */
+    .news-item {
+      padding: 0.6rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+    .news-item:last-child { border-bottom: none; }
+    .news-title { color: var(--text); }
+    .news-meta { font-size: 0.75rem; color: var(--text-mute); margin-top: 0.2rem; }
+    .news-source { color: var(--accent); }
+
+    /* Disclaimer */
+    .disclaimer {
+      text-align: center;
+      padding: 1.5rem 1rem;
+      color: var(--text-mute);
+      font-size: 0.8rem;
+      margin-top: 1rem;
+      border-top: 1px solid var(--border);
+    }
+
+    /* 전략 스크린 칸 분리 */
+    .strat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0.8rem; }
+    .strat-col { border: 1px solid var(--border); border-radius: 10px; padding: 0.6rem 0.8rem; background: rgba(255,255,255,0.02); }
+    .strat-head { display: flex; align-items: center; justify-content: space-between; gap: 0.4rem; margin-bottom: 0.3rem; flex-wrap: wrap; }
+    .strat-name { font-weight: 700; font-size: 0.95rem; }
+    .copy-btn { font-size: 0.78rem; padding: 0.35rem 0.6rem; border: 1px solid var(--border); border-radius: 6px;
+      background: var(--green); color: #fff; cursor: pointer; white-space: nowrap; }
+    .copy-btn:active { opacity: 0.7; }
+    .code { color: var(--muted); font-size: 0.82rem; }
+    .code-copy { display: inline-block; font-size: 0.8rem; padding: 0.05rem 0.4rem; margin-left: 0.3rem;
+      border: 1px solid var(--border); border-radius: 5px; background: var(--bg); color: var(--text-dim);
+      cursor: pointer; vertical-align: middle; }
+    .code-copy:active { opacity: 0.6; }
+    .pick-meta { color: var(--muted); font-size: 0.8rem; margin-top: 0.2rem; }
+    .pick-line { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; margin-top: 0.35rem; }
+    .strat-col .watch-list li { padding-left: 0; }
+    .strat-col .watch-list li::before { content: ""; }
+
+    /* Responsive */
+    @media (max-width: 880px) {
+      .pick.has-chart { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 640px) {
+      .indexes { grid-template-columns: 1fr 1fr; }  /* 모바일도 2x2 유지 */
+      .header h1 { font-size: 1.25rem; }
+      .pick-name { font-size: 1rem; }
+      .strat-grid { grid-template-columns: 1fr; }  /* 모바일 1열 */
+    }
+    /* Top3 헤드라인 */
+    .top3-sec { border: 2px solid var(--green); border-radius: 12px; padding: 0.8rem 1rem; background: rgba(63,185,80,0.06); margin-bottom: 1rem; }
+    .top3-card { padding: 0.6rem 0; border-bottom: 1px dashed var(--border); }
+    .top3-card:last-of-type { border-bottom: none; }
+    .top3-head { display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap; }
+    .top3-rank { display: inline-flex; width: 1.6rem; height: 1.6rem; align-items: center; justify-content: center;
+      background: var(--green); color: #fff; border-radius: 50%; font-weight: 700; font-size: 0.9rem; }
+    .top3-head a { color: var(--txt); text-decoration: none; border-bottom: 1px dashed var(--accent); font-size: 1.05rem; }
+    .top3-reason { color: var(--sub, var(--muted)); font-size: 0.86rem; margin-top: 0.3rem; padding-left: 2.1rem; line-height: 1.4; }
+    .top3-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; padding-left: 2.1rem; margin: 0.3rem 0; }
+    .gap-badge { font-size: 0.8rem; color: var(--text-dim); }
+    .gap-badge.overheat { color: var(--red); font-weight: 700; }
+  </style>
+</head>
+<body>
+  <div class="container">
+
+    <header class="header">
+      <h1>📊 마감 전 시장 리포트 (종가베팅)</h1>
+      <div class="meta">
+        <span class="badge pre">
+          🟡 마감 전
+        </span>
+        <span>2026년 12월 09일 14:50</span>
+      </div>
+      <div style="margin-top:0.5rem;">
+        <div class="label" style="font-size:0.78rem;color:var(--text-dim);">🚦 지수 상태 신호등</div>
+        <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:3px;">
+          <span class="strat-badge" onclick="showFlag(this)" data-flag="phase:바닥권" style="cursor:pointer;" title="신호등 설명">🔵 코스피 바닥권 ⓘ</span>
+          <span class="strat-badge" onclick="showFlag(this)" data-flag="phase:하락전환" style="cursor:pointer;" title="신호등 설명">🔻 코스닥 하락전환 ⓘ</span>
+        </div>
+      </div>
+    </header>
+
+
+
+    <section>
+      <h2><span class="icon">📈</span>주요 지수</h2>
+      <div class="indexes">
+          <div class="index-card down">
+            <div class="index-info">
+              <div class="index-name">KOSPI</div>
+              <div class="index-value">5,251.35</div>
+              <div class="index-change down-text">
+                -77.06
+                (-1.45%)
+              </div>
+            </div>
+            <div class="index-spark"><img src="charts/2026-12-09-KOSPI-candle.png" alt="KOSPI 캔들" loading="lazy"></div>
+          </div>
+          <div class="index-card down">
+            <div class="index-info">
+              <div class="index-name">KOSDAQ</div>
+              <div class="index-value">722.81</div>
+              <div class="index-change down-text">
+                -6.72
+                (-0.92%)
+              </div>
+            </div>
+            <div class="index-spark"><img src="charts/2026-12-09-KOSDAQ-candle.png" alt="KOSDAQ 캔들" loading="lazy"></div>
+          </div>
+        <div class="index-card up">
+          <div class="index-info">
+            <div class="index-name">원/달러</div>
+            <div class="index-value">1,319.08</div>
+            <div class="index-change up-text">+0.56%</div>
+          </div>
+<div class="index-spark"><img src="charts/2026-12-09-fx-candle.png" alt="환율 캔들" loading="lazy"></div>        </div>
+        <div class="index-card up">
+          <div class="index-info">
+            <div class="index-name">WTI 유가</div>
+            <div class="index-value">$82.29</div>
+            <div class="index-change up-text">+0.00%</div>
+          </div>
+<div class="index-spark"><img src="charts/2026-12-09-wti-candle.png" alt="유가 캔들" loading="lazy"></div>        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="icon">💰</span>투자자 수급 <span style="color:var(--text-dim);font-size:0.8rem;">(최근 3일 · 순매수 억원)</span></h2>
+      <table class="supply-table">
+        <thead><tr><th>날짜</th><th>시장</th><th>개인</th><th>외국인</th><th>기관</th></tr></thead>
+        <tbody>
+          <tr >
+            <td class="sup-date">12/09</td>
+            <td class="sup-mk">코스피</td>
+            <td class="up-text">+3,303</td>
+            <td class="down-text">-9,245</td>
+            <td class="down-text">-3,501</td>
+          </tr>
+          <tr >
+            <td class="sup-date"></td>
+            <td class="sup-mk">코스닥</td>
+            <td class="up-text">+899</td>
+            <td class="down-text">-1,552</td>
+            <td class="up-text">+824</td>
+          </tr>
+          <tr >
+            <td class="sup-date">12/08</td>
+            <td class="sup-mk">코스피</td>
+            <td class="down-text">-2,168</td>
+            <td class="down-text">-10,048</td>
+            <td class="up-text">+3,073</td>
+          </tr>
+          <tr >
+            <td class="sup-date"></td>
+            <td class="sup-mk">코스닥</td>
+            <td class="down-text">-137</td>
+            <td class="down-text">-776</td>
+            <td class="up-text">+838</td>
+          </tr>
+          <tr >
+            <td class="sup-date">12/07</td>
+            <td class="sup-mk">코스피</td>
+            <td class="down-text">-15</td>
+            <td class="down-text">-5,863</td>
+            <td class="down-text">-3,040</td>
+          </tr>
+          <tr >
+            <td class="sup-date"></td>
+            <td class="sup-mk">코스닥</td>
+            <td class="up-text">+2,278</td>
+            <td class="down-text">-860</td>
+            <td class="down-text">-1,431</td>
+          </tr>
+        </tbody>
+      </table>
+      <p style="font-size:11px;color:var(--text-dim);margin-top:0.3rem;">+순매수 / −순매도(억원). 외국인·기관 동반 매수가 수급상 유리. </p>
+      <div class="summary-box" style="margin-top:0.6rem;"><div class="label">🔎 수급 요약 (최근 일주일 · 연속·전일/전주대비)</div><p>외국인은 코스피에서 4일 연속 순매도(-9,245억원)를 기록하며 전일 대비 매도 규모는 감소했으나 전주 대비 순매도 전환했고, 코스닥 시장에서도 전주 대비 순매도로 돌아서며 3일 연속 순매도(-1,552억원)를 이어가 전일 대비 매도 폭을 키웠습니다. 
+
+코스피 기관은 전일 대비 순매도로 돌아서며 1일 연속 순매도(-3,501억원)를 나타냈으나 전주 대비 매도 규모는 줄어들었습니다. 
+
+반면 코스닥 기관은 전일 대비 순매수 폭이 소폭 줄었으나 전주 대비 순매수로 전환하며 2일 연속 순매수(+824억원)를 유지했습니다.</p></div>
+    </section>
+
+    <section>
+      <h2><span class="icon">🤖</span>AI 시장 요약</h2>
+      <div class="summary-box">
+        <div class="label">한 줄 요약</div>
+        <p>반도체 대형주의 약세로 코스피와 코스닥이 동반 하락하는 가운데, 토스 관련주와 제지, 로봇 등 개별 테마주 중심의 차별화 장세가 나타나고 있습니다.</p>
+      </div>
+      <div class="summary-box">
+        <div class="label">왜 움직였나</div>
+        <p>메모리 반도체 업황 둔화 우려로 삼성전자와 SK하이닉스 등 시총 상위 반도체주에 외국인과 기관의 매도세가 집중되었습니다. 지수 하락으로 대형주 수급이 약화된 반면, 장 마감을 앞두고 토스 상장 이슈, 개별 호실적/이슈성 테마로 단기 수급이 쏠리는 종가 베팅 양상이 뚜렷합니다.</p>
+      </div>
+      <div class="summary-box">
+        <div class="label">테마 해설</div>
+        <p>지수 대형주의 조정 속에 신규 개별 모멘텀을 보유한 중소형 테마로 순환매가 집중되는 흐름입니다. 특히 토스 지분 관련주, 제지, 휴머노이드 로봇 등 명확한 이슈가 있는 테마가 시장 대비 압도적인 강세를 보이고 있습니다.</p>
+      </div>
+    </section>
+
+
+
+
+
+    <section>
+      <h2><span class="icon">🔥</span>강세/약세 테마 Top 10 <span style="color:var(--text-dim);font-size:0.8rem;">(🚀주도 = 오늘 상위종목이 속한 테마)</span></h2>
+      <div class="theme">
+        <div class="theme-rank">1</div>
+        <div class="theme-info">
+          <div class="name">토스(toss)</div>
+          <div class="leads">▸ 한국전자인증, 이월드, 엔비티</div>
+          <div class="theme-why">💡 반도체 대형주 약세 속에서 개별 재료를 보유한 핀테크 플랫폼 테마로 순환매 자금이 유입되었습니다. 한국전자인증, 이월드 등 토스 관련 지분 보유 및 협력 기업들을 중심으로 강세가 나타났습니다.</div>
+        </div>
+        <div class="theme-pct up-text">
+          +5.47%
+        </div>
+        <div class="theme-reason">토스 상장 추진 기대감 및 플랫폼 가치 재평가 소식에 한국전자인증, 이월드 등 지분 및 관계사 주가로 매수세가 강하게 쏠렸습니다.</div>
+      </div>
+      <div class="theme">
+        <div class="theme-rank">2</div>
+        <div class="theme-info">
+          <div class="name">제지</div>
+          <div class="leads">▸ 깨끗한나라, 한국제지, 해성산업</div>
+          <div class="theme-why">💡 증시 전반의 변동성 확대 속에서 주가 부담이 적고 경기 방어적 성격을 지닌 제지 업종으로 순환매 자금이 이동했습니다. 깨끗한나라, 한국제지 등이 주도주로 올라서며 상승을 이끌었습니다.</div>
+        </div>
+        <div class="theme-pct up-text">
+          +3.33%
+        </div>
+        <div class="theme-reason">깨끗한나라의 급등을 필두로 한국제지 등 펄프 가격 수혜 및 지배구조/사업재편 모멘텀이 부각된 제지 업체 전반에 강력한 수급이 유입되었습니다.</div>
+      </div>
+      <div class="theme">
+        <div class="theme-rank">3</div>
+        <div class="theme-info">
+          <div class="name">김밥(냉동김밥 등)</div>
+          <div class="leads">▸ 한울앤제주, 사조대림, 풀무원</div>
+          <div class="theme-why">💡 K-푸드 수출 호조 및 글로벌 냉동김밥 수요 확대에 대한 기대감이 식품주 전반으로 이어졌습니다. 사조대림, 풀무원 등 주요 음식료 주도주를 중심으로 매수세가 집중되었습니다.</div>
+        </div>
+        <div class="theme-pct up-text">
+          +2.58%
+        </div>
+        <div class="theme-reason">K-푸드 수출 호조 및 냉동김밥 글로벌 수요 증가 뉴스 호재가 지속되며 사조대림, 풀무원 등 식품 관련주에 순환매 유입이 이어졌습니다.</div>
+      </div>
+      <div class="theme">
+        <div class="theme-rank">4</div>
+        <div class="theme-info">
+          <div class="name">편의점</div>
+          <div class="leads">▸ 롯데지주, 유성티엔에스, BGF리테일</div>
+          <div class="theme-why">💡 코스피 약세장 속에서 실적 안정성과 경기 방어주 매력이 부각되며 유통·편의점 관련주로 자금이 유입되었습니다. BGF리테일과 롯데지주 등 대형 유통 지주 및 편의점 주도주가 강세를 뒷받침했습니다.</div>
+        </div>
+        <div class="theme-pct up-text">
+          +2.16%
+        </div>
+      </div>
+      <div class="theme">
+        <div class="theme-rank">5</div>
+        <div class="theme-info">
+          <div class="name">피지컬 AI/휴머노이드 로봇</div>
+          <div class="leads">▸ 이랜시스, 에이엘로봇, 씨메스로보틱스</div>
+          <div class="theme-why">💡 AI 기술과 로봇 공학이 결합된 차세대 피지컬 AI 시장의 성장 기대감이 지속되며 수급이 유입되었습니다. 이랜시스, 에이엘로봇 등 관련 기술 및 부품주를 중심으로 매수세가 몰렸습니다.</div>
+        </div>
+        <div class="theme-pct up-text">
+          +2.09%
+        </div>
+        <div class="theme-reason">글로벌 빅테크의 휴머노이드 로봇 시장 진출 확대와 AI 결합 기대감에 따라 이랜시스, 에이엘로봇 등 관련 부품·로봇주에 매수세가 몰렸습니다.</div>
+      </div>
+      <div class="theme">
+        <div class="theme-rank">6</div>
+        <div class="theme-info">
+          <div class="name">로봇(산업용/협동로봇 등)</div>
+          <div class="leads">▸ 이랜시스, 에이엘로봇, 우림피티에스</div>
+          <div class="theme-why">💡 산업 자동화 및 스마트팩토리 도입 확대에 따른 로봇 수요 증가 기대감에 따라 순환매가 유입되었습니다. 이랜시스, 우림피티에스 등 로봇 감속기 및 부품 관련주들이 주도주로 상승했습니다.</div>
+        </div>
+        <div class="theme-pct up-text">
+          +1.96%
+        </div>
+      </div>
+      <div class="theme">
+        <div class="theme-rank">7</div>
+        <div class="theme-info">
+          <div class="name">광고</div>
+          <div class="leads">▸ 매드업, 와이즈버즈, 플레이디</div>
+        </div>
+        <div class="theme-pct up-text">
+          +1.89%
+        </div>
+      </div>
+      <div class="theme">
+        <div class="theme-rank">8</div>
+        <div class="theme-info">
+          <div class="name">자동차 대표주</div>
+          <div class="leads">▸ 현대모비스, KG모빌리티, 한온시스템</div>
+        </div>
+        <div class="theme-pct up-text">
+          +1.87%
+        </div>
+        <div class="theme-reason">반도체 대비 상대적인 실적 안정성과 현대모비스의 단기 강세(+8.70%)에 힘입어 한온시스템 등 자동차 부품·대표주가 시장 대비 견조한 상승세를 기록했습니다.</div>
+      </div>
+      <div class="theme">
+        <div class="theme-rank">9</div>
+        <div class="theme-info">
+          <div class="name">코로나19(음압병실/음압구급차)</div>
+          <div class="leads">▸ 케이엔솔, 오텍, 신성이엔지</div>
+        </div>
+        <div class="theme-pct up-text">
+          +1.86%
+        </div>
+        <div class="theme-reason">케이엔솔, 오텍 등 음압 시설 및 특수 장비 관련 종목에 장 후반 낙폭 과대 반등 및 자금 쏠림 신호가 감지되었습니다.</div>
+      </div>
+      <div class="theme">
+        <div class="theme-rank">10</div>
+        <div class="theme-info">
+          <div class="name">보톡스(보툴리눔톡신)</div>
+          <div class="leads">▸ 제테마, 휴젤, 휴온스글로벌</div>
+        </div>
+        <div class="theme-pct up-text">
+          +1.83%
+        </div>
+      </div>
+    </section>
+
+
+
+
+
+
+    <section>
+      <h2><span class="icon">🩹</span>E 투매 바닥 반등 <span style="color:var(--text-dim);font-size:0.8rem;">(투매 capitulation + 반등 · 🔥=지수 동반 바닥)</span></h2>
+      <p style="color:var(--text-dim);font-size:0.9rem;margin:0.4rem 0;">현재 E(투매 바닥) 신호 없음 — 시장이 바닥권(지수 RSI·공포탐욕 극단)이 아닐 땐 비어있는 게 정상입니다.</p>
+      <p class="disclaimer" style="font-size:12px;">※ 투매 바닥(RSI≤30+50선이격+거래량폭증)에서 반등 시작 포착, 4시간봉 RSI도 과매도. 🔥는 지수(나스닥/S&P·코스피)도 RSI<35 동반 바닥(강신호). 떨어지는 칼날 위험 — 매수 추천 아님, 판단·책임 본인.</p>
+    </section>
+
+
+    <section>
+      <h2><span class="icon">📐</span>F. 60일선 지지 <span style="color:var(--text-dim);font-size:0.8rem;">(60일선까지 눌렸다 지지 마감 · 참고용)</span></h2>
+      <p style="color:var(--text-dim);font-size:0.9rem;margin:0.4rem 0;">오늘 60일선 지지 마감 종목 없음 — 60일선까지 눌렸다 지지받고 마감한 종목이 있을 때만 표시됩니다(참고용).</p>
+      <p class="disclaimer" style="font-size:12px;">※ 60일선까지 눌렸다 지지받고 마감한 종목(<strong>참고 태그</strong>). 백테스트상 다음날 반등 엣지 없음(승률 48~49%·생존편향 포함) 확인됨 — <strong>매수 추천·시그널 아님, 종합점수/Top3에도 미반영</strong>. 단순 참고용.</p>
+    </section>
+
+    <section>
+      <h2><span class="icon">🧬</span>삼각수렴 임박 <span style="color:var(--text-dim);font-size:0.8rem;">(변동성 수축·돌파 직전 코일 · 참고용)</span></h2>
+      <p style="color:var(--text-dim);font-size:0.9rem;margin:0.4rem 0;">오늘 삼각수렴 임박 종목 없음 — 변동성이 수축돼 돌파 직전인 코일 종목이 있을 때만 표시됩니다(참고용).</p>
+      <p class="disclaimer" style="font-size:12px;">※ 삼각수렴 돌파 <strong>임박</strong> 종목. <strong>📐장기 삼각수렴</strong>(수개월 대형 삼각형, 볼록껍질 추세선+실수축) = 백테스트 491건 <strong>승률 66%·평균 +8.7%/20일</strong>로 엣지 확인(HOOD·TSLA류 대박 초입). <strong>단기 코일</strong> = 엣지 약함(승률 ~60% 베타 수준). 🔻대칭=고점↓·저점↑ / 🟰바닥지지=저점 평평. 매수추천 아님·종합점수/Top3 미반영(관찰용).</p>
+    </section>
+
+    <section>
+      <h2><span class="icon">🏦</span>수급 주도 <span style="color:var(--text-dim);font-size:0.8rem;">(기관·외인 연속 순매수 + 급등 · 참고용)</span></h2>
+      <ul class="watch-list">
+        <li>
+          <a href="https://finance.naver.com/item/main.naver?code=004540" target="_blank" rel="noopener"><strong>깨끗한나라</strong></a>
+          <span class="pick-ticker">004540·코스피</span> · 1,709원
+          <span class="up-text">+29.4%</span>
+<div class="pick-sub" style="color:var(--green);">💰 외인 6일 연속 순매수</div><button type="button" class="ai-btn" onclick="showAI(this)" data-name="깨끗한나라" data-summary="🏢 제지 및 위생용품 제조
+제지 테마 상승 흐름 속에서 경영권 갈등 및 지분경쟁 이슈가 부각되며 시장 하락세에도 상한가까지 급등했습니다.
+📰 호재뉴스: 경영권 갈등 부각 및 폭락장 속 나홀로 급등 행진
+📋 공시: 없음
+💰 수급(최근): 외인 ▲순매수6일 · 기관 ▼순매도 · 개인 ▼순매도6일">🤖 AI요약</button>        </li>
+        <li>
+          <a href="https://finance.naver.com/item/main.naver?code=004545" target="_blank" rel="noopener"><strong>깨끗한나라우</strong></a>
+          <span class="pick-ticker">004545·코스피</span> · 4,905원
+          <span class="up-text">+29.9%</span>
+<div class="pick-sub" style="color:var(--green);">💰 외인 3일 연속 순매수</div><button type="button" class="ai-btn" onclick="showAI(this)" data-name="깨끗한나라우" data-summary="🏢 제지 및 위생용품 제조
+경영권 분쟁 및 지분경쟁 이슈가 부각되며 매수세가 쏠려 우선주 상한가를 기록했습니다.
+📰 호재뉴스: 지분경쟁 및 경영권 이슈 부각으로 연일 상한가 행진
+📋 공시: 확인 불가
+💰 수급(최근): 외인 ▲순매수3일 · 기관 ▼순매도 · 개인 ▼순매도3일">🤖 AI요약</button>        </li>
+        <li>
+          <a href="https://finance.naver.com/item/main.naver?code=010280" target="_blank" rel="noopener"><strong>아이티센엔텍</strong></a>
+          <span class="pick-ticker">010280·코스닥</span> · 9,070원
+          <span class="up-text">+27.0%</span>
+<span class="strat-badge" style="background:var(--green);">📈정배열</span><div class="pick-sub" style="color:var(--green);">💰 외인 3일 연속 순매수</div><button type="button" class="ai-btn" onclick="showAI(this)" data-name="아이티센엔텍" data-summary="🏢 IT 서비스 및 시스템 통합(SI)
+최근 4개 분기 실적 대비 PER 1.7배 수준의 극단적 저평가 분석과 공공사업 수주 기대감이 부각되며 주가가 급등했습니다.
+📰 호재뉴스: 실적 대비 극단적 저평가 분석 및 공공 SI 사업 수주 기대
+📋 공시: 없음
+💰 수급(최근): 외인 ▲순매수3일 · 기관 ▼순매도 · 개인 ▼순매도3일">🤖 AI요약</button>        </li>
+      </ul>
+      <p class="disclaimer" style="font-size:12px;">※ 기관/외인 연속 순매수 + 당일 급등 + <strong>정배열/추세</strong> 종목(A/B/C/D 패턴 무관). 📈정배열·🚀주도테마(오늘)·🕒최근 한달 주도테마 표기. 🤖AI요약에 📰호재뉴스·📋공시. <strong>백테스트상 정배열만 본전·비정배열은 손실 → 매수 추천 아님·Top3 미반영</strong>. 참고용(미래에셋생명류 포착, 사용자 요청).</p>
+    </section>
+
+
+
+
+
+
+
+
+
+    <section>
+      <h2><span class="icon">💹</span>종목 순위</h2>
+      <div class="tabs">
+        <div class="tab active" data-tab="volume">거래량 상위</div>
+        <div class="tab" data-tab="gainers">상승률 상위</div>
+        <div class="tab" data-tab="losers">하락률 상위</div>
+      </div>
+
+      <div class="tab-pane active" data-pane="volume">
+        <div class="stock-list">
+          <div class="stock-row">
+            <div class="stock-rank">9</div>
+            <div class="stock-name">
+              현대약품<span class="ticker">004310·코스피</span>
+            </div>
+            <div class="stock-price">8,340원</div>
+            <div class="stock-pct up-text">
+              +29.30%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">19</div>
+            <div class="stock-name">
+              삼성전자<span class="ticker">005930·코스피</span>
+            </div>
+            <div class="stock-price">181,300원</div>
+            <div class="stock-pct down-text">
+              -3.05%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">21</div>
+            <div class="stock-name">
+              깨끗한나라<span class="ticker">004540·코스피</span>
+            </div>
+            <div class="stock-price">1,702원</div>
+            <div class="stock-pct up-text">
+              +28.84%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">28</div>
+            <div class="stock-name">
+              한온시스템<span class="ticker">018880·코스피</span>
+            </div>
+            <div class="stock-price">3,655원</div>
+            <div class="stock-pct up-text">
+              +2.52%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">29</div>
+            <div class="stock-name">
+              명문제약<span class="ticker">017180·코스피</span>
+            </div>
+            <div class="stock-price">1,116원</div>
+            <div class="stock-pct up-text">
+              +7.10%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">35</div>
+            <div class="stock-name">
+              대원전선<span class="ticker">006340·코스피</span>
+            </div>
+            <div class="stock-price">11,310원</div>
+            <div class="stock-pct down-text">
+              -2.42%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">38</div>
+            <div class="stock-name">
+              디아이씨<span class="ticker">092200·코스피</span>
+            </div>
+            <div class="stock-price">5,590원</div>
+            <div class="stock-pct up-text">
+              +2.19%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">39</div>
+            <div class="stock-name">
+              삼성공조<span class="ticker">006660·코스피</span>
+            </div>
+            <div class="stock-price">11,840원</div>
+            <div class="stock-pct up-text">
+              +11.07%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">40</div>
+            <div class="stock-name">
+              LG씨엔에스<span class="ticker">064400·코스피</span>
+            </div>
+            <div class="stock-price">92,500원</div>
+            <div class="stock-pct up-text">
+              +2.89%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">41</div>
+            <div class="stock-name">
+              팬오션<span class="ticker">028670·코스피</span>
+            </div>
+            <div class="stock-price">5,840원</div>
+            <div class="stock-pct up-text">
+              +5.04%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">46</div>
+            <div class="stock-name">
+              DB<span class="ticker">012030·코스피</span>
+            </div>
+            <div class="stock-price">2,650원</div>
+            <div class="stock-pct down-text">
+              -2.21%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">47</div>
+            <div class="stock-name">
+              대한해운<span class="ticker">005880·코스피</span>
+            </div>
+            <div class="stock-price">2,130원</div>
+            <div class="stock-pct up-text">
+              +1.43%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">48</div>
+            <div class="stock-name">
+              SK하이닉스<span class="ticker">000660·코스피</span>
+            </div>
+            <div class="stock-price">1,231,000원</div>
+            <div class="stock-pct down-text">
+              -3.07%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">50</div>
+            <div class="stock-name">
+              한화생명<span class="ticker">088350·코스피</span>
+            </div>
+            <div class="stock-price">3,970원</div>
+            <div class="stock-pct down-text">
+              -0.87%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">51</div>
+            <div class="stock-name">
+              HMM<span class="ticker">011200·코스피</span>
+            </div>
+            <div class="stock-price">24,800원</div>
+            <div class="stock-pct up-text">
+              +3.12%
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane " data-pane="gainers">
+        <div class="stock-list">
+          <div class="stock-row">
+            <div class="stock-rank">3</div>
+            <div class="stock-name">
+              현대약품<span class="ticker">004310·코스피</span>
+            </div>
+            <div class="stock-price">8,340원</div>
+            <div class="stock-pct up-text">
+              +29.30%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">4</div>
+            <div class="stock-name">
+              깨끗한나라<span class="ticker">004540·코스피</span>
+            </div>
+            <div class="stock-price">1,702원</div>
+            <div class="stock-pct up-text">
+              +28.84%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">5</div>
+            <div class="stock-name">
+              대구백화점<span class="ticker">006370·코스피</span>
+            </div>
+            <div class="stock-price">2,720원</div>
+            <div class="stock-pct up-text">
+              +13.81%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">6</div>
+            <div class="stock-name">
+              웅진<span class="ticker">016880·코스피</span>
+            </div>
+            <div class="stock-price">1,752원</div>
+            <div class="stock-pct up-text">
+              +12.16%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">7</div>
+            <div class="stock-name">
+              삼성공조<span class="ticker">006660·코스피</span>
+            </div>
+            <div class="stock-price">11,840원</div>
+            <div class="stock-pct up-text">
+              +11.07%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">8</div>
+            <div class="stock-name">
+              한미사이언스<span class="ticker">008930·코스피</span>
+            </div>
+            <div class="stock-price">58,800원</div>
+            <div class="stock-pct up-text">
+              +10.94%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">9</div>
+            <div class="stock-name">
+              한국제지<span class="ticker">027970·코스피</span>
+            </div>
+            <div class="stock-price">1,894원</div>
+            <div class="stock-pct up-text">
+              +9.42%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">10</div>
+            <div class="stock-name">
+              F&amp;F홀딩스<span class="ticker">007700·코스피</span>
+            </div>
+            <div class="stock-price">17,430원</div>
+            <div class="stock-pct up-text">
+              +8.94%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">11</div>
+            <div class="stock-name">
+              현대모비스<span class="ticker">012330·코스피</span>
+            </div>
+            <div class="stock-price">375,000원</div>
+            <div class="stock-pct up-text">
+              +8.70%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">12</div>
+            <div class="stock-name">
+              코오롱<span class="ticker">002020·코스피</span>
+            </div>
+            <div class="stock-price">22,400원</div>
+            <div class="stock-pct up-text">
+              +6.92%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">13</div>
+            <div class="stock-name">
+              BGF<span class="ticker">027410·코스피</span>
+            </div>
+            <div class="stock-price">4,390원</div>
+            <div class="stock-pct up-text">
+              +6.81%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">14</div>
+            <div class="stock-name">
+              이월드<span class="ticker">084680·코스피</span>
+            </div>
+            <div class="stock-price">2,280원</div>
+            <div class="stock-pct up-text">
+              +6.79%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">15</div>
+            <div class="stock-name">
+              삼천리<span class="ticker">004690·코스피</span>
+            </div>
+            <div class="stock-price">162,000원</div>
+            <div class="stock-pct up-text">
+              +6.37%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">16</div>
+            <div class="stock-name">
+              명문제약<span class="ticker">017180·코스피</span>
+            </div>
+            <div class="stock-price">1,116원</div>
+            <div class="stock-pct up-text">
+              +7.10%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">17</div>
+            <div class="stock-name">
+              삼화콘덴서<span class="ticker">001820·코스피</span>
+            </div>
+            <div class="stock-price">97,500원</div>
+            <div class="stock-pct up-text">
+              +6.09%
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="tab-pane " data-pane="losers">
+        <div class="stock-list">
+          <div class="stock-row">
+            <div class="stock-rank">2</div>
+            <div class="stock-name">
+              STX그린로지스<span class="ticker">465770·코스피</span>
+            </div>
+            <div class="stock-price">1,740원</div>
+            <div class="stock-pct down-text">
+              -13.43%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">3</div>
+            <div class="stock-name">
+              MH에탄올<span class="ticker">023150·코스피</span>
+            </div>
+            <div class="stock-price">2,045원</div>
+            <div class="stock-pct down-text">
+              -9.11%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">4</div>
+            <div class="stock-name">
+              HD현대일렉트릭<span class="ticker">267260·코스피</span>
+            </div>
+            <div class="stock-price">508,000원</div>
+            <div class="stock-pct down-text">
+              -6.62%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">5</div>
+            <div class="stock-name">
+              영진약품<span class="ticker">003520·코스피</span>
+            </div>
+            <div class="stock-price">658원</div>
+            <div class="stock-pct down-text">
+              -6.53%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">7</div>
+            <div class="stock-name">
+              에어부산<span class="ticker">298690·코스피</span>
+            </div>
+            <div class="stock-price">2,010원</div>
+            <div class="stock-pct down-text">
+              -5.85%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">8</div>
+            <div class="stock-name">
+              혜인<span class="ticker">003010·코스피</span>
+            </div>
+            <div class="stock-price">6,300원</div>
+            <div class="stock-pct down-text">
+              -6.11%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">9</div>
+            <div class="stock-name">
+              케이씨텍<span class="ticker">281820·코스피</span>
+            </div>
+            <div class="stock-price">93,800원</div>
+            <div class="stock-pct down-text">
+              -5.44%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">10</div>
+            <div class="stock-name">
+              유니퀘스트<span class="ticker">077500·코스피</span>
+            </div>
+            <div class="stock-price">10,280원</div>
+            <div class="stock-pct down-text">
+              -5.17%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">11</div>
+            <div class="stock-name">
+              평화산업<span class="ticker">090080·코스피</span>
+            </div>
+            <div class="stock-price">670원</div>
+            <div class="stock-pct down-text">
+              -4.96%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">12</div>
+            <div class="stock-name">
+              현대백화점<span class="ticker">069960·코스피</span>
+            </div>
+            <div class="stock-price">81,900원</div>
+            <div class="stock-pct down-text">
+              -4.88%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">13</div>
+            <div class="stock-name">
+              진양화학<span class="ticker">051630·코스피</span>
+            </div>
+            <div class="stock-price">5,430원</div>
+            <div class="stock-pct down-text">
+              -4.74%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">14</div>
+            <div class="stock-name">
+              SK스퀘어<span class="ticker">402340·코스피</span>
+            </div>
+            <div class="stock-price">734,000원</div>
+            <div class="stock-pct down-text">
+              -4.68%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">15</div>
+            <div class="stock-name">
+              다이나맥<span class="ticker">000040·코스피</span>
+            </div>
+            <div class="stock-price">1,279원</div>
+            <div class="stock-pct down-text">
+              -4.55%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">16</div>
+            <div class="stock-name">
+              우성머티리얼스<span class="ticker">011300·코스피</span>
+            </div>
+            <div class="stock-price">1,599원</div>
+            <div class="stock-pct down-text">
+              -4.48%
+            </div>
+          </div>
+          <div class="stock-row">
+            <div class="stock-rank">17</div>
+            <div class="stock-name">
+              티엠씨<span class="ticker">217590·코스피</span>
+            </div>
+            <div class="stock-price">9,200원</div>
+            <div class="stock-pct down-text">
+              -4.47%
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2><span class="icon">📰</span>주요 시장 뉴스</h2>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/008/0005452940" target="_blank" rel="noopener" class="news-title">시총보다 큰 매수 주문 또…&#39;허수 호가&#39; 의심에 당국 주시</a>
+        <div class="news-meta">
+<span class="news-source">머니투데이</span> · 20261209144024        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/421/0009335503" target="_blank" rel="noopener" class="news-title">&#34;반도체 2028년부터 둔화 가능성…한국은 중국 인도보다 훨씬 취약&#34;</a>
+        <div class="news-meta">
+<span class="news-source">뉴스1</span> · 20261209143656        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/215/0001275565" target="_blank" rel="noopener" class="news-title">메모리 사이클 다음 수혜는 ‘모듈’…한양證 “드림텍·한양디지텍 주목”</a>
+        <div class="news-meta">
+<span class="news-source">한국경제TV</span> · 20261209143608        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/215/0001275564" target="_blank" rel="noopener" class="news-title">&#39;슈퍼 목요일&#39; 경계...이것 놓치면 &#39;낭패&#39; [딥시그널]</a>
+        <div class="news-meta">
+<span class="news-source">한국경제TV</span> · 20261209143306        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/014/0005616613" target="_blank" rel="noopener" class="news-title">[단독]현대차 연금 따낸 한투…증권사, 500조 퇴직연금 시장 공략</a>
+        <div class="news-meta">
+<span class="news-source">파이낸셜뉴스</span> · 20261209141513        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/008/0005452878" target="_blank" rel="noopener" class="news-title">&#34;이게 국장이지&#34;…이삭토스트 알바생 인기에 이름만 닮은 기업 &#39;상한가&#39;</a>
+        <div class="news-meta">
+<span class="news-source">머니투데이</span> · 20261209134237        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/014/0005616576" target="_blank" rel="noopener" class="news-title">반도체가 띄운 성장률의 부메랑…AI 소외 기업은 고금리에 &#39;신음&#39; [fn마켓워치]</a>
+        <div class="news-meta">
+<span class="news-source">파이낸셜뉴스</span> · 20261209133713        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/014/0005616575" target="_blank" rel="noopener" class="news-title">삼전닉스 손절 고민하는 개미들…전문가 &#34;지금 팔고 나오는 것, 늦은 감 있어&#34;</a>
+        <div class="news-meta">
+<span class="news-source">파이낸셜뉴스</span> · 20261209133710        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/015/0005363716" target="_blank" rel="noopener" class="news-title">&#39;삼전닉스 주가 어쩌나&#39;…개미들 떨게 한 &#39;이상신호&#39; 포착 [분석+]</a>
+        <div class="news-meta">
+<span class="news-source">한국경제</span> · 20261209133414        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/018/0006422724" target="_blank" rel="noopener" class="news-title">코스피, 반도체 부진 속 1%대 하락 5273선…코스닥은 낙폭 축소 725선</a>
+        <div class="news-meta">
+<span class="news-source">이데일리</span> · 20261209132811        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/648/0000053387" target="_blank" rel="noopener" class="news-title">유진-다올 M&amp;A에서 불거진 &#39;1주 평등&#39; 논란…상상인증권에도 불똥 튀나</a>
+        <div class="news-meta">
+<span class="news-source">비즈워치</span> · 20261209132308        </div>
+      </div>
+      <div class="news-item">
+        <a href="https://n.news.naver.com/article/023/0004014336" target="_blank" rel="noopener" class="news-title">AI 활용한 해킹 급증?…은행계좌 지키는 5가지 방법</a>
+        <div class="news-meta">
+<span class="news-source">조선일보</span> · 20261209130106        </div>
+      </div>
+    </section>
+
+
+
+    <div class="disclaimer">
+      ※ 본 리포트는 공개 데이터 기반 참고용 정보입니다.<br>
+      투자 판단·매매 결정·결과 책임은 전적으로 본인에게 있습니다.<br><br>
+      <a href="../index.html">← 메인으로</a>
+    </div>
+
+  </div>
+
+  <div id="lightbox" class="lightbox" onclick="this.classList.remove('active')">
+    <img id="lightbox-img" src="" alt="차트 확대">
+  </div>
+
+  <div id="ai-modal" class="ai-modal" onclick="if(event.target===this)this.classList.remove('active')">
+    <div class="ai-modal-content">
+      <button type="button" class="ai-modal-close" onclick="document.getElementById('ai-modal').classList.remove('active')">✕</button>
+      <h3 id="ai-modal-title">🤖 AI 요약</h3>
+      <div id="ai-modal-body" class="ai-body"></div>
+      <p class="disclaimer" style="font-size:11px;margin-top:0.9rem;">※ AI 생성 참고용 요약입니다. 매수 추천이 아니며 판단·책임은 본인에게 있습니다.</p>
+    </div>
+  </div>
+
+  <script>
+    // Simple tab switcher
+    document.querySelectorAll('.tab').forEach(tab => {
+      tab.addEventListener('click', () => {
+        const id = tab.dataset.tab;
+        document.querySelectorAll('.tab').forEach(t => t.classList.remove('active'));
+        document.querySelectorAll('.tab-pane').forEach(p => p.classList.remove('active'));
+        tab.classList.add('active');
+        document.querySelector(`[data-pane="${id}"]`).classList.add('active');
+      });
+    });
+
+    // 개별 종목코드 복사 — 6자리 코드만 클립보드에 복사 (MTS 검색창 붙여넣기용)
+    function copyCode(btn) {
+      const code = (btn.dataset.code || '').trim();
+      if (!code) return;
+      const done = () => {
+        const orig = btn.textContent;
+        btn.textContent = '✅';
+        setTimeout(() => { btn.textContent = orig; }, 1200);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code).then(done).catch(() => fallbackCopy(code, done));
+      } else {
+        fallbackCopy(code, done);
+      }
+    }
+
+    // 종목 AI 요약 모달 표시 (사전 생성된 data-summary)
+    function showAI(btn) {
+      document.getElementById('ai-modal-title').textContent = '🤖 ' + (btn.dataset.name || '') + ' · AI 요약';
+      document.getElementById('ai-modal-body').textContent = btn.dataset.summary || '요약이 없습니다.';
+      document.getElementById('ai-modal').classList.add('active');
+    }
+
+    // 전략 시그널 설명 팝업 (배지 클릭, 사용자 #456)
+    const STRAT_INFO = {
+      'A': {name: '수렴 후 상승', cond: '변동성 수렴(볼린저밴드 폭 축소)으로 바닥을 다진 뒤, 거래량이 실리며 박스권 상단을 상향 돌파하는 초입.'},
+      'B': {name: '20일선 눌림목', cond: '상승추세 종목이 20일 이동평균선 부근까지 조정(눌림)받고 지지·반등을 확인하는 자리(과확장·급반전 제외).'},
+      'C': {name: '추세추종', cond: '정배열(단기>중기>장기 이평) 상승추세가 이어지며 신고가권에서 강세를 지속하는 흐름.'},
+      'D': {name: '추세 반전', cond: '하락추세가 바닥을 다진 뒤 주요 이평선을 상향 돌파하며 추세가 위로 꺾이는 반전 초기.'},
+      'E': {name: '투매 바닥 반등', cond: '최근 주도주가 투매(RSI≤30 + 50일선 이격 과대 + 거래량 급증)로 급락 후 반등 양봉이 나오는 자리.'},
+      '급등초입': {name: '급등 초입', cond: '20일 신고가 돌파 + 거래량 급증 + 당일 강세 — 추세 확인보다 빠른 진입(변동성 큼).'}
+    };
+    function showStrat(btn) {
+      const strats = (btn.dataset.strats || '').split(',').map(s => s.trim()).filter(Boolean);
+      const body = strats.map(s => {
+        const info = STRAT_INFO[s];
+        return info ? (s + ' 시그널: ' + info.name + '\n조건: ' + info.cond) : (s + ' 시그널');
+      }).join('\n\n');
+      document.getElementById('ai-modal-title').textContent = '🎯 전략 시그널 설명';
+      document.getElementById('ai-modal-body').textContent = body || '설명이 없습니다.';
+      document.getElementById('ai-modal').classList.add('active');
+    }
+
+    // 조건 플래그(과열·끝물·눌림·조정·신호등) 설명 팝업 (사용자 #459)
+    const FLAG_INFO = {
+      'overheat': '🔥 단기과열주의 — 일봉 볼린저밴드(20일·2σ) 상단을 종가가 돌파 = 단기 과열. C(추세추종) 종목에만 표시하며, 단기 조정 가능성 참고용(즉시 하락 보장 아님).',
+      'pullback': '🟢 5<10 단기눌림 — 5일선이 10일선 아래로 내려간 단기 데드크로스이나 아직 20일선 위 = 상승추세 중 단기 조정(눌림). 홀드/저가매수 참고.',
+      'correction': '⚠️ 5<10 조정시작 — 5<10 데드크로스 + 20일선 이탈 조짐 = 조정 시작 가능. 추세추종(C)에서 익절·리스크관리 검토 신호.',
+      'endstage': '⚠️ 끝물 — 단기 급등이 과도해 추세 막바지(상투) 위험 구간. 신규 진입 주의.',
+      'macddiv': '⚠️ MACD 고점주의 — 가격은 직전보다 높은 고점인데 MACD 고점은 낮아짐(상승 동력 약화 = 약세 다이버전스). ★약신호 참고용: 백테스트상 10일내 -5% 조정은 37%뿐(62%는 계속 상승, RSI과열 결합 시 오히려 악화). 조정 보장 아님, 보조 정보로만.',
+      'bulldiv': '🔀 강세 다이버전스 — 가격은 직전 저점보다 낮아졌는데 RSI 저점은 높아짐(하락 동력 약화 가능). D(추세반전) 종목에 참고 태그로만 표시. ⚠️ 백테스트 검증 미통과(아웃오브샘플에서 베이스라인 대비 엣지 없음·오히려 −): 매수 신호 아님, 가중치 0의 단순 참고 정보입니다.',
+      'ma60fail': '⚠️ 60선 복귀실패(lower high) — 상승추세 종목이 60일선을 이탈한 뒤 직전 고점을 회복하지 못함(lower high). 사용자 2026-06-22 연구: 60선 \'터치\'는 매수자리지만 \'이탈 후 복귀실패\'가 추세 훼손의 진짜 신호. ⚠️ OOS 백테스트상 \'복귀실패=계속 하락\'은 강세장에서 오히려 반등(미통과) → 매도 신호 아님, 가중치 0 경고 정보입니다.',
+      'rswarn': '⚠️ RS 약화(약세 다이버전스) — 가격은 신고가권인데 시장(코스피/S&P500)대비 상대강도(RS)는 이미 고점에서 꺾임(시장대비 동력 소진). 사용자 2026-06-22 연구: 천장 친 종목의 공통점. ⚠️ 표본 작아 엣지 약함 → 매도 신호 아님, 가중치 0 경고 정보입니다.',
+      'rsconfirm': '🟢 RS 강세 유지 — 종목이 시장(코스피/S&P500)대비 상대강도(RS) 신고가 부근을 유지(시장을 압도). 눌림 추매 시 신뢰 가점 참고용. ⚠️ 가중치 0 참고 정보 — 단독 매수 신호 아님.',
+      'phase:바닥권': '🔵 바닥권(1차) — 일봉 RSI≤30 / 60일선 이격≤-7% / 일봉 CCI≤-200 중 하나. 과매도 1차 바닥(백테스트 20일후 +5~10%).',
+      'phase:강한 바닥': '🔵🔵 강한 바닥(중기) — 주봉 RSI≤31 또는 주봉 CCI≤-200. 코스닥 제외(노이즈). 백테스트 12주후 +6~10%·승률 60~88%.',
+      'phase:역대급 대바닥': '🔵🔵🔵 역대급 대바닥 — 월봉 RSI≤31. 2008 금융위기급 세대 바닥(매우 희귀, 6개월후 +14~60%).',
+      'phase:과열': '🔴 과열 — 지수 이격 임계 초과 + RSI≥70 = 고점권 경계(정보용). 단일지표 고점 적중률 낮아 매도 트리거 아님.',
+      'phase:상승전환': '🔼 상승전환 — 5일선 음→양 회복 + 20일선 위 = 진짜 반등 초입(백테스트 미국 69% vs 가짜 46%).',
+      'phase:하락전환': '🔻 하락전환 — 60일선 이탈 = 중기 추세 하락 전환 경계.',
+      'phase:조정': '🟠 조정 — 20일선 이탈 = 단기 조정 국면.',
+      'phase:단기눌림': '🟡 단기눌림 — 5일선만 이탈(20일선은 위) = 일시적 단기 조정.',
+      'phase:정상': '🟢 정상 — 과열·바닥·전환 신호 없는 일반 상승/중립 구간.'
+    };
+    function showFlag(btn) {
+      if (window.event) window.event.stopPropagation();
+      document.getElementById('ai-modal-title').textContent = 'ℹ️ 시그널 설명';
+      document.getElementById('ai-modal-body').textContent = FLAG_INFO[btn.dataset.flag] || '설명이 없습니다.';
+      document.getElementById('ai-modal').classList.add('active');
+    }
+
+    // 관심종목 일괄등록 복사 (모바일 호환) — "/watch 005930 000660 ..." 클립보드 복사
+    function copyWatch(btn) {
+      const codes = (btn.dataset.codes || '').trim();
+      if (!codes) return;
+      const text = '/watch ' + codes;
+      const done = () => {
+        const orig = btn.textContent;
+        btn.textContent = '✅ 복사됨';
+        setTimeout(() => { btn.textContent = orig; }, 1500);
+      };
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
+      } else {
+        fallbackCopy(text, done);
+      }
+    }
+    function fallbackCopy(text, done) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.top = '0';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.focus();
+      ta.setSelectionRange(0, text.length);  // iOS 호환
+      ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      if (done) done();
+    }
+
+    // 지수 차트 클릭 → 라이트박스 확대 (작은 카드 가시성 보완)
+    document.querySelectorAll('.index-spark img').forEach(function (im) {
+      im.addEventListener('click', function () {
+        document.getElementById('lightbox-img').src = this.src;
+        document.getElementById('lightbox').classList.add('active');
+      });
+    });
+  </script>
+</body>
+</html>
