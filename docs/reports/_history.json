@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-10",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-10-us-pre.html",
+    "summary": "현재 프리장은 연준의 25bp 금리 인상 결정 이후 CPI 발표를 앞두고 지수 선물이 소폭 하락하는 경계감이 형성되어 있습니다. 기술/IT(-1.32%) 및 반도체(-1.88%) 섹터가 약세를 이끄는 가운데, 방산/우주항공(+2.07%) 및 신재생에너",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-10",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-10-post.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-02",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-02-us.html",
-    "summary": "S&P500 7,404(+0.81%) · 나스닥 24,800(+1.31%). 강세 섹터: 반도체, 태양광/신재생, 기술/IT.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
