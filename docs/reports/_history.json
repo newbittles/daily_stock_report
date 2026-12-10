@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-10",
+    "time": "16:00",
+    "mode": "post_close",
+    "url": "reports/2026-12-10-post.html",
+    "summary": "오늘 코스피(+1.71%)와 코스닥(+1.26%)은 주요 이벤트 불확실성 완화 속에 삼성전자, SK하이닉스 등 대형 반도체주와 AI 연관 테마의 동반 강세에 힘입어 상승 마감했습니다.",
+    "kospi_pct": 1.71,
+    "kosdaq_pct": 1.26
+  },
+  {
+    "date": "2026-12-10",
     "time": "14:50",
     "mode": "pre_close",
     "url": "reports/2026-12-10-pre.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-12-02-us.html",
     "summary": "S&P500 7,404(+0.81%) · 나스닥 24,800(+1.31%). 강세 섹터: 반도체, 태양광/신재생, 기술/IT.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-01",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-12-01-us-mid.html",
-    "summary": "미국 증시는 젠슨 황 엔비디아 CEO의 청문회 증언을 앞두고 AI 기술주 회복세가 나타나며 S&P500(+0.31%)과 나스닥(+0.12%)은 상승 마감했으나 다우(-0.03%)는 보합권에서 미세 하락했습니다. 필라델피아반도체지수(+1.31%)의 반등",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
