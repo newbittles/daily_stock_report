@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-10",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-10-us-mid.html",
+    "summary": "금일 미국 증시는 CPI 인플레이션 보고서 발표에 따른 금리 경계감으로 다우(-0.75%)와 S&P500(-0.07%)이 하락했으나, 브로드컴(+7.82%) 등 주요 기술주 호조로 나스닥(+0.25%)과 필라델피아 반도체 지수(+0.51%)는 상승 마",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-10",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-10-us-pre.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,424.8(+2.65%) · 코스닥 746.7(+2.05%). 강세 테마: 전선, 고체산화물 연료전지(SOFC), 온디바이스 AI.",
     "kospi_pct": 2.65,
     "kosdaq_pct": 2.05
-  },
-  {
-    "date": "2026-12-02",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-02-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
