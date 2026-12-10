@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-10",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-10-pre.html",
+    "summary": "마이크론 급등 및 FOMC 금리 불확실성 해소 호재로 삼성전자와 SK하이닉스가 반등하며 코스피와 코스닥 모두 1%대 이상 강세를 기록하고 있습니다.",
+    "kospi_pct": 1.93,
+    "kosdaq_pct": 1.37
+  },
+  {
+    "date": "2026-12-10",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-10-us-after.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-12-01-us-mid.html",
     "summary": "미국 증시는 젠슨 황 엔비디아 CEO의 청문회 증언을 앞두고 AI 기술주 회복세가 나타나며 S&P500(+0.31%)과 나스닥(+0.12%)은 상승 마감했으나 다우(-0.03%)는 보합권에서 미세 하락했습니다. 필라델피아반도체지수(+1.31%)의 반등",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-01",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-12-01-us-pre.html",
-    "summary": "현재 프리장은 S&P500 선물(+0.44%)과 나스닥 선물(+0.61%)이 일제히 상승하며 긍정적인 투자 심리 속에 거래를 시작하고 있습니다. 엔비디아(+4.19%), AMD(+3.17%), 브로드컴(+2.68%) 등 반도체 대형주들이 강세를 보이며",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
