@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-11",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-11-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-11",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-11-us.html",
@@ -529,14 +538,5 @@
     "summary": "S&P500 7,404(+0.81%) · 나스닥 24,800(+1.31%). 강세 섹터: 반도체, 태양광/신재생, 기술/IT.",
     "kospi_pct": null,
     "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-02",
-    "time": "11:40",
-    "mode": "midday",
-    "url": "reports/2026-12-02-midday.html",
-    "summary": "코스피 5,360.6(+1.44%) · 코스닥 739.1(+1.01%). 강세 테마: 전선, 전력설비, 해저터널(지하화/지하도로 등).",
-    "kospi_pct": 1.44,
-    "kosdaq_pct": 1.01
   }
 ]
