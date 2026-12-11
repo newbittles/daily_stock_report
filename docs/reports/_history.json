@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-11",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-11-us-mid.html",
+    "summary": "S&P500 7,048(+0.03%) · 나스닥 23,340(-0.00%). 강세 섹터: 경기소비재, 방산/우주항공, 태양광/신재생.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-11",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-11-us-pre.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,394.2(+0.85%) · 코스닥 742.6(+1.42%). 강세 테마: 지역화폐, 전자결제(전자화폐), STO(토큰증권 발행).",
     "kospi_pct": 0.85,
     "kosdaq_pct": 1.42
-  },
-  {
-    "date": "2026-12-03",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-03-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
