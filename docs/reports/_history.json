@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-11",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-11-us-pre.html",
+    "summary": "현재 프리장 미국 증시는 AI 수익성 불안과 연준 정책 우려에 따른 위험회피 심리로 약세 분위기가 이어지는 가운데 지수 선물은 혼조세를 나타내고 있습니다. 엔비디아(+0.41%)가 소폭 반등하는 동안 메타(-1.70%), 알파벳(-1.35%), 테슬라",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-11",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-11-post.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-03",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-03-us.html",
-    "summary": "S&P500 7,401(-0.04%) · 나스닥 24,689(-0.45%). 강세 섹터: 헬스케어/바이오, 에너지, 방산/우주항공.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
