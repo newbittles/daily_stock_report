@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-11",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-11-pre.html",
+    "summary": "코스피 5,087.1(-4.93%) · 코스닥 711.6(-3.02%). 강세 테마: 애플페이, 캐릭터상품, 항공/저가 항공사(LCC).",
+    "kospi_pct": -4.93,
+    "kosdaq_pct": -3.02
+  },
+  {
+    "date": "2026-12-11",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-11-us-after.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-12-02-us-mid.html",
     "summary": "간밤 미국 증시는 엔비디아(-3.72%)를 필두로 한 AI 랠리 부담과 반도체 약세로 나스닥(-0.89%)과 S&P500(-0.28%)은 하락했으나 다우 지수(+0.35%)는 상승하며 혼조세를 보였습니다. 헬스케어(+2.06%)와 방산(+1.22%),",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-02",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-12-02-us-pre.html",
-    "summary": "현재 미국 프리장 시장은 S&P500 선물(+0.38%)과 나스닥 선물(+0.36%)이 소폭 상승세를 보이는 가운데, 기술주와 가치주 간의 엇갈린 흐름이 나타나는 혼조세입니다. 국제 유가와 금 가격 상승 속에 에너지(+1.25%) 및 헬스케어(+0.9",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
