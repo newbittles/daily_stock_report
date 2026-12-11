@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-11",
+    "time": "16:00",
+    "mode": "post_close",
+    "url": "reports/2026-12-11-post.html",
+    "summary": "코스피 5,064.3(-5.36%) · 코스닥 707.9(-3.53%). 강세 테마: 애플페이, 육계, 항공/저가 항공사(LCC).",
+    "kospi_pct": -5.36,
+    "kosdaq_pct": -3.53
+  },
+  {
+    "date": "2026-12-11",
     "time": "14:50",
     "mode": "pre_close",
     "url": "reports/2026-12-11-pre.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-12-03-us.html",
     "summary": "S&P500 7,401(-0.04%) · 나스닥 24,689(-0.45%). 강세 섹터: 헬스케어/바이오, 에너지, 방산/우주항공.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-02",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-12-02-us-mid.html",
-    "summary": "간밤 미국 증시는 엔비디아(-3.72%)를 필두로 한 AI 랠리 부담과 반도체 약세로 나스닥(-0.89%)과 S&P500(-0.28%)은 하락했으나 다우 지수(+0.35%)는 상승하며 혼조세를 보였습니다. 헬스케어(+2.06%)와 방산(+1.22%),",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
