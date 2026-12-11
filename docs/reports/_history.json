@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-11",
+    "time": "09:15",
+    "mode": "kr_open",
+    "url": "reports/2026-12-11-kr-open.html",
+    "summary": "코스피 5,126.0(-4.21%) · 코스닥 705.5(-3.85%). 강세 테마: 보안주(정보), 육계, 애플페이.",
+    "kospi_pct": -4.21,
+    "kosdaq_pct": -3.85
+  },
+  {
+    "date": "2026-12-11",
     "time": "08:05",
     "mode": "kr_premarket",
     "url": "reports/2026-12-11-kr-pre.html",
@@ -529,14 +538,5 @@
     "summary": "증안펀드 조성 등 시장 안정 조치 호재 속에 전선, 전력설비, 핵융합 등 전력 인프라 및 에너테크 테마로의 폭발적인 수급 쏠림이 나타나고 있습니다.",
     "kospi_pct": 0.98,
     "kosdaq_pct": 0.36
-  },
-  {
-    "date": "2026-12-02",
-    "time": "13:00",
-    "mode": "us_afterhours",
-    "url": "reports/2026-12-02-us-after.html",
-    "summary": "S&P500 7,404(+0.81%) · 나스닥 24,800(+1.31%). 강세 섹터: 반도체, 태양광/신재생, 기술/IT.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
