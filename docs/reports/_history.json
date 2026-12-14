@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-15",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-15-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-15",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-15-us.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,526.6(+0.15%) · 코스닥 740.9(-2.02%). 강세 테마: 초전도체, 양자암호/양자컴퓨팅, 유심(USIM).",
     "kospi_pct": 0.15,
     "kosdaq_pct": -2.02
-  },
-  {
-    "date": "2026-12-04",
-    "time": "09:15",
-    "mode": "kr_open",
-    "url": "reports/2026-12-04-kr-open.html",
-    "summary": "코스피 5,598.2(+1.45%) · 코스닥 751.1(-0.66%). 강세 테마: 양자암호/양자컴퓨팅, 초전도체, 보안주(정보).",
-    "kospi_pct": 1.45,
-    "kosdaq_pct": -0.66
   }
 ]
