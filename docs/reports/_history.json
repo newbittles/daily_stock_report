@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-15",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-15-us-pre.html",
+    "summary": "개장 전 미국 증시는 지수별로 혼조세를 보이는 가운데 빅테크와 반도체 업종을 중심으로 반등을 시도하고 있습니다. 오라클의 클라우드 매출 급증 소식과 PPI 발표를 앞둔 경계감 속에서 기술주 및 반도체 섹터(+0.76%), 태양광/신재생(+0.90%)이",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-15",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-15-post.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-12-05-us.html",
     "summary": "S&P500 7,297(-1.47%) · 나스닥 24,187(-2.37%). 강세 섹터: 헬스케어/바이오, 에너지, 금융.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-04",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-12-04-us-mid.html",
-    "summary": "S&P500 7,350(-0.76%) · 나스닥 24,415(-1.47%). 강세 섹터: 헬스케어/바이오, 방산/우주항공, 금융.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
