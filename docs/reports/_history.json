@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-15",
+    "time": "16:00",
+    "mode": "post_close",
+    "url": "reports/2026-12-15-post.html",
+    "summary": "코스피 5,010.0(-2.36%) · 코스닥 740.5(+0.86%). 강세 테마: 지역화폐, 전자결제(전자화폐), 스테이블코인.",
+    "kospi_pct": -2.36,
+    "kosdaq_pct": 0.86
+  },
+  {
+    "date": "2026-12-15",
     "time": "14:50",
     "mode": "pre_close",
     "url": "reports/2026-12-15-pre.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-12-04-us-mid.html",
     "summary": "S&P500 7,350(-0.76%) · 나스닥 24,415(-1.47%). 강세 섹터: 헬스케어/바이오, 방산/우주항공, 금융.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-04",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-12-04-us-pre.html",
-    "summary": "현재 미국 증시 프리장은 지수 선물(S&P500 +0.50%, 나스닥 +0.47%)이 오름세를 보이는 가운데, 대형 기술주와 전통 섹터 간의 뚜렷한 혼조세가 나타나고 있습니다. OpenAI 관련 보고서로 인한 AI 수익성 및 경계감이 재부각되면서 반도",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
