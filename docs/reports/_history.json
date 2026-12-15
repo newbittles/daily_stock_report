@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-15",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-15-us-mid.html",
+    "summary": "금일 미국 증시는 필라델피아 반도체 지수(+1.82%)와 나스닥(+0.79%)의 강세에 힘입어 상승한 반면, 다우 지수(-0.06%)는 소폭 하락하며 혼조세로 마감했습니다. 오라클의 상승 및 인플레이션 우려 완화 속에서 반도체와 경기소비재 등 기술주 ",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-15",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-15-us-pre.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-05",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-05-us.html",
-    "summary": "S&P500 7,297(-1.47%) · 나스닥 24,187(-2.37%). 강세 섹터: 헬스케어/바이오, 에너지, 금융.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
