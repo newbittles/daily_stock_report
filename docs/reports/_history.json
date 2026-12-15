@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-16",
+    "time": "06:30",
+    "mode": "us_morning",
+    "url": "reports/2026-12-16-us.html",
+    "summary": "S&P500 6,893(-1.30%) · 나스닥 23,106(-0.87%). 강세 섹터: 2차전지/리튬, 반도체, 기술/IT.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
     "date": "2026-12-15",
     "time": "23:40",
     "mode": "us_intraday",
@@ -529,14 +538,5 @@
     "summary": "금일 국내 증시는 보안 우려에 따른 양자암호 전환 기대감으로 보안, 양자컴퓨팅, 클라우드 등 IT 테마가 급등세를 이끌며 코스피와 코스닥 모두 1% 넘게 반등하고 있습니다. \n\n장중 주요 종목의 흐름을 보면, 엑스게이트가 장 초반 -3.8%까지 밀린 ",
     "kospi_pct": 1.33,
     "kosdaq_pct": 1.79
-  },
-  {
-    "date": "2026-12-07",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-07-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
