@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-15",
+    "time": "13:00",
+    "mode": "us_afterhours",
+    "url": "reports/2026-12-15-us-after.html",
+    "summary": "S&P500 6,985(-1.15%) · 나스닥 23,309(-1.18%). 강세 섹터: 태양광/신재생, 경기소비재, 2차전지/리튬.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-15",
     "time": "11:40",
     "mode": "midday",
     "url": "reports/2026-12-15-midday.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,241.6(-5.01%) · 코스닥 711.4(-5.92%). 강세 테마: 양자암호/양자컴퓨팅, 유심(USIM), 초전도체.",
     "kospi_pct": -5.01,
     "kosdaq_pct": -5.92
-  },
-  {
-    "date": "2026-12-04",
-    "time": "14:50",
-    "mode": "pre_close",
-    "url": "reports/2026-12-04-pre.html",
-    "summary": "코스피 5,236.2(-5.11%) · 코스닥 710.5(-6.03%). 강세 테마: 양자암호/양자컴퓨팅, 초전도체, 유심(USIM).",
-    "kospi_pct": -5.11,
-    "kosdaq_pct": -6.03
   }
 ]
