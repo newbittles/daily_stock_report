@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-16",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-16-us-pre.html",
+    "summary": "직전 정규장의 급락세를 뒤로하고 현재 프리장에서는 AI 및 반도체 주요 종목들의 반등에 힘입어 나스닥 선물(+0.07%)과 S&P500 선물(+0.12%)이 소폭 상승세를 보이고 있습니다. 엔비디아(+1.51%), AMD(+2.58%), 브로드컴(+1",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-16",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-16-post.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-08",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-08-us.html",
-    "summary": "금일 미국 증시는 엔비디아(-5.72%)를 비롯한 반도체주의 급락과 테슬라(-10.36%)의 폭락이 지수를 끌어내리며 다우(-0.67%), S&P500(-1.02%), 나스닥(-1.49%) 3대 지수가 일제히 하락 마감했습니다. 필라델피아 반도체 지수",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
