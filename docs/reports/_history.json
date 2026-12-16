@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-16",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-16-pre.html",
+    "summary": "코스피 5,041.1(+0.62%) · 코스닥 731.9(-1.17%). 강세 테마: 지역화폐, 남-북-러 가스관사업, 강관업체(Steel pipe).",
+    "kospi_pct": 0.62,
+    "kosdaq_pct": -1.17
+  },
+  {
+    "date": "2026-12-16",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-16-us-after.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-12-07-us-mid.html",
     "summary": "간밤 미국 증시는 연준의 금리 결정을 앞둔 경계감과 AI 및 반도체주의 급락 여파로 나스닥(-1.45%)과 S&P500(-0.75%)을 중심으로 하락 마감했습니다. 빅테크 및 반도체 업종이 시장 하락을 주도한 반면, 금융(+0.60%)과 에너지(+0.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-07",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-12-07-us-pre.html",
-    "summary": "현재 미국 프리장 시장은 주요 지수별로 혼조세를 보이는 가운데, 반도체 및 전기차 섹터의 급락 여파로 나스닥 선물이 약세를 나타내고 있습니다. 메타(+2.13%), 알파벳(+1.40%) 등 일부 빅테크와 헬스케어(+0.92%), 에너지(+0.58%) ",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
