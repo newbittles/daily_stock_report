@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-17",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-17-pre.html",
+    "summary": "코스피가 1.78% 상승하며 대형 반도체주와 금융·보험주의 동반 강세 속에 장 마감을 앞두고 높은 상승 흐름을 유지하고 있습니다.",
+    "kospi_pct": 1.78,
+    "kosdaq_pct": 0.91
+  },
+  {
+    "date": "2026-12-17",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-17-us-after.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-12-08-us-mid.html",
     "summary": "금일 미국 증시는 연준(Fed) 회의를 앞둔 관망세 속에서도 반도체와 AI 관련 기술주의 반등에 힘입어 다우(+0.31%), S&P500(+0.39%), 나스닥(+0.63%) 모두 상승 마감했습니다. 기술/IT(+1.42%) 섹터와 필라델피아 반도체 ",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-08",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-12-08-us-pre.html",
-    "summary": "현재 프리장 시장은 연준(Fed) 회의를 앞두고 직전 정규장에서 급락했던 반도체와 기술주를 중심으로 반등을 시도하며 S&P500 선물(+0.11%)과 나스닥 선물(+0.08%)이 소폭 상승 중입니다. 반도체(+1.93%)와 방산/우주항공(+1.09%)",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
