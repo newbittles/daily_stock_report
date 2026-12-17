@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-17",
+    "time": "16:00",
+    "mode": "post_close",
+    "url": "reports/2026-12-17-post.html",
+    "summary": "코스피 5,153.7(+2.26%) · 코스닥 743.5(+1.49%). 강세 테마: 손해보험, 보안주(정보), 생명보험.",
+    "kospi_pct": 2.26,
+    "kosdaq_pct": 1.49
+  },
+  {
+    "date": "2026-12-17",
     "time": "14:50",
     "mode": "pre_close",
     "url": "reports/2026-12-17-pre.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-12-09-us.html",
     "summary": "S&P500 7,257(+0.48%) · 나스닥 24,026(+0.84%). 강세 섹터: 기술/IT, 2차전지/리튬, 방산/우주항공.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-08",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-12-08-us-mid.html",
-    "summary": "금일 미국 증시는 연준(Fed) 회의를 앞둔 관망세 속에서도 반도체와 AI 관련 기술주의 반등에 힘입어 다우(+0.31%), S&P500(+0.39%), 나스닥(+0.63%) 모두 상승 마감했습니다. 기술/IT(+1.42%) 섹터와 필라델피아 반도체 ",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
