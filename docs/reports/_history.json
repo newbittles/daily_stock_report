@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-17",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-17-us-pre.html",
+    "summary": "현재 프리장은 나스닥 선물(+0.95%)과 S&P500 선물(+0.72%)이 상승세를 나타내며 반도체와 IT 기술주 주도의 강한 훈풍이 불고 있습니다. 직전 정규장의 필라델피아반도체지수(+5.99%) 급등에 이어 프리장에서도 SOXL(+10.02%),",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-17",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-17-post.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-09",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-09-us.html",
-    "summary": "S&P500 7,257(+0.48%) · 나스닥 24,026(+0.84%). 강세 섹터: 기술/IT, 2차전지/리튬, 방산/우주항공.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
