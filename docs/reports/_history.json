@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-17",
+    "time": "13:00",
+    "mode": "us_afterhours",
+    "url": "reports/2026-12-17-us-after.html",
+    "summary": "S&P500 6,974(+1.17%) · 나스닥 23,448(+1.48%). 강세 섹터: 반도체, 기술/IT, 2차전지/리튬.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-17",
     "time": "11:40",
     "mode": "midday",
     "url": "reports/2026-12-17-midday.html",
@@ -529,14 +538,5 @@
     "summary": "현재 프리장 시장은 연준(Fed) 회의를 앞두고 직전 정규장에서 급락했던 반도체와 기술주를 중심으로 반등을 시도하며 S&P500 선물(+0.11%)과 나스닥 선물(+0.08%)이 소폭 상승 중입니다. 반도체(+1.93%)와 방산/우주항공(+1.09%)",
     "kospi_pct": null,
     "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-08",
-    "time": "16:00",
-    "mode": "post_close",
-    "url": "reports/2026-12-08-post.html",
-    "summary": "코스피 5,328.4(+2.00%) · 코스닥 729.5(+3.15%). 강세 테마: AI 챗봇(챗GPT 등), 2차전지(나트륨이온), 2차전지(전고체).",
-    "kospi_pct": 2.0,
-    "kosdaq_pct": 3.15
   }
 ]
