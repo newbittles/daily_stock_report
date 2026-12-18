@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-18",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-18-us-mid.html",
+    "summary": "S&P500 7,198(-0.00%) · 나스닥 24,395(-0.12%). 강세 섹터: 에너지, 금융, 경기소비재.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-18",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-18-us-pre.html",
@@ -529,14 +538,5 @@
     "summary": "오늘 한국 증시는 글로벌 반도체 훈풍에 힘입어 코스피(+2.84%)와 코스닥(+2.91%) 모두 강한 급등세를 보이고 있으며, 뉴로모픽 반도체·CXL·반도체 대표주 등 반도체 및 AI·로봇 관련 테마가 시장 상승을 강력하게 견인하고 있습니다. \n\n장중",
     "kospi_pct": 2.84,
     "kosdaq_pct": 2.91
-  },
-  {
-    "date": "2026-12-10",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-10-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
