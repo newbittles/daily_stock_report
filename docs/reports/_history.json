@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-18",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-18-us-pre.html",
+    "summary": "현재 미국 정규장 개장 전 프리장에서는 나스닥 선물(+0.40%)과 S&P500 선물(+0.17%)이 소폭 상승세를 보이는 가운데 섹터별 뚜렷한 차별화가 진행되고 있습니다. 마이크론의 가이던스 실망감과 AI 우려로 반도체 및 IT 섹터가 약세를 보이는",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-18",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-18-post.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-10",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-10-us.html",
-    "summary": "금일 미국 증시는 연준(Fed)의 만장일치 25bp 기준금리 인상 발표에도 불구하고 하락세를 회복하며 S&P 500(+0.01%)과 나스닥(+0.16%)이 보합권 상방으로 마감했습니다. 마이크로소프트와 테슬라 등 일부 빅테크의 약세에도 불구하고 필라델",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
