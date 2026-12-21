@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-21",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-21-us-mid.html",
+    "summary": "크리스마스 단축 거래주를 맞이하여 산타랠리 기대감 속에 다우(+0.37%), S&P500(+0.47%), 나스닥(+0.51%) 등 미 주요 3대 지수가 일제히 상승 마감했습니다. 알파벳(+3.97%), 메타(+2.02%) 등 대형 빅테크와 방산/우주항",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-21",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-21-us-pre.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-11",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-11-us.html",
-    "summary": "미국 증시는 끈질긴 인플레이션과 연준의 금리 인상 가능성, AI 투자 속도 조절에 대한 우려가 맞물리며 다우(-3.13%), 나스닥(-3.03%), S&P500(-2.91%) 등 3대 지수가 일제히 급락했습니다. 반도체(-5.02%)와 기술/IT(-4",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
