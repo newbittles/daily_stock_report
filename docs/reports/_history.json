@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-22",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-22-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-22",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-22-us.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,116.1(-4.39%) · 코스닥 712.5(-2.89%). 강세 테마: 미디어(방송/신문), 애플페이, 육계.",
     "kospi_pct": -4.39,
     "kosdaq_pct": -2.89
-  },
-  {
-    "date": "2026-12-11",
-    "time": "09:15",
-    "mode": "kr_open",
-    "url": "reports/2026-12-11-kr-open.html",
-    "summary": "코스피 5,126.0(-4.21%) · 코스닥 705.5(-3.85%). 강세 테마: 보안주(정보), 육계, 애플페이.",
-    "kospi_pct": -4.21,
-    "kosdaq_pct": -3.85
   }
 ]
