@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-22",
+    "time": "09:15",
+    "mode": "kr_open",
+    "url": "reports/2026-12-22-kr-open.html",
+    "summary": "코스피 5,243.4(-0.89%) · 코스닥 752.6(-0.87%). 강세 테마: 고체산화물 연료전지(SOFC), 모더나(MODERNA), 요소수.",
+    "kospi_pct": -0.89,
+    "kosdaq_pct": -0.87
+  },
+  {
+    "date": "2026-12-22",
     "time": "08:05",
     "mode": "kr_premarket",
     "url": "reports/2026-12-22-kr-pre.html",
@@ -529,14 +538,5 @@
     "summary": "S&P500 7,047(-2.91%) · 나스닥 23,334(-3.03%). 강세 섹터: 에너지, 경기소비재, 방산/우주항공.",
     "kospi_pct": null,
     "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-11",
-    "time": "11:40",
-    "mode": "midday",
-    "url": "reports/2026-12-11-midday.html",
-    "summary": "코스피 5,116.1(-4.39%) · 코스닥 712.5(-2.89%). 강세 테마: 미디어(방송/신문), 애플페이, 육계.",
-    "kospi_pct": -4.39,
-    "kosdaq_pct": -2.89
   }
 ]
