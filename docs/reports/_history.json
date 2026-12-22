@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-22",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-22-pre.html",
+    "summary": "코스피 5,161.1(-2.44%) · 코스닥 742.5(-2.19%). 강세 테마: 요소수, 유심(USIM), 모더나(MODERNA).",
+    "kospi_pct": -2.44,
+    "kosdaq_pct": -2.19
+  },
+  {
+    "date": "2026-12-22",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-22-us-after.html",
@@ -529,14 +538,5 @@
     "summary": "직전 정규장의 대폭락 이후 현재 프리장에서는 나스닥 선물(+1.04%)과 S&P500 선물(+0.46%)이 반등을 시도하며 기술주 중심의 반등 분위기를 형성하고 있습니다. 엔비디아(+0.22%), 브로드컴(+1.03%), AMD(+0.92%) 등 반도",
     "kospi_pct": null,
     "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-11",
-    "time": "16:00",
-    "mode": "post_close",
-    "url": "reports/2026-12-11-post.html",
-    "summary": "코스피 5,064.3(-5.36%) · 코스닥 707.9(-3.53%). 강세 테마: 애플페이, 육계, 항공/저가 항공사(LCC).",
-    "kospi_pct": -5.36,
-    "kosdaq_pct": -3.53
   }
 ]
