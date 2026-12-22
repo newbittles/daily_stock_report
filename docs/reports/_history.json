@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-22",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-22-us-pre.html",
+    "summary": "현재 프리장은 미 의회의 새로운 반도체 수출 규제안 통과 소식으로 엔비디아(-4.52%), AMD(-4.98%) 등 반도체 종목이 급락하며 나스닥 선물(-0.78%)을 중심으로 약세를 보이고 있습니다. 반면 방산/우주항공(+1.94%), 에너지(+0.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-22",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-22-post.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-12-12-us.html",
     "summary": "금일 미국 증시는 전일 매도세 이후 기술주 중심의 반등세가 나타나며 나스닥(+1.09%)과 S&P500(+0.28%)은 상승 마감했으나, 연준의 추가 금리 인상 우려로 다우 지수(-0.31%)는 하락하며 혼조세를 보였습니다. 필라델피아 반도체 지수(+",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-11",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-12-11-us-mid.html",
-    "summary": "S&P500 7,048(+0.03%) · 나스닥 23,340(-0.00%). 강세 섹터: 경기소비재, 방산/우주항공, 태양광/신재생.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
