@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-23",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-23-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-23",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-23-us.html",
@@ -529,14 +538,5 @@
     "summary": "오늘 국내 증시는 개인과 외국인의 매도세 속에서도 코스피가 2%대, 코스닥이 3%대 급등하는 강세를 보이고 있으며, 보안과 항공·LCC 관련 테마가 시장의 상승을 주도하고 있습니다. 장중 주요 종목 흐름에서는 대한광통신이 장 초반 -2.6%까지 밀린 ",
     "kospi_pct": 2.0,
     "kosdaq_pct": 3.6
-  },
-  {
-    "date": "2026-12-14",
-    "time": "09:15",
-    "mode": "kr_open",
-    "url": "reports/2026-12-14-kr-open.html",
-    "summary": "코스피 5,171.7(+2.12%) · 코스닥 723.7(+2.24%). 강세 테마: 퓨리오사AI, 창투사, 항공/저가 항공사(LCC).",
-    "kospi_pct": 2.12,
-    "kosdaq_pct": 2.24
   }
 ]
