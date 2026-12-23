@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-23",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-23-pre.html",
+    "summary": "코스피 5,226.5(+1.03%) · 코스닥 740.6(-0.49%). 강세 테마: 요소수, 희귀금속(희토류 등), 전선.",
+    "kospi_pct": 1.03,
+    "kosdaq_pct": -0.49
+  },
+  {
+    "date": "2026-12-23",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-23-us-after.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-12-14-us-mid.html",
     "summary": "금일 미국 증시는 테슬라(+5.30%)와 브로드컴(+4.07%)을 필두로 한 기술주 및 반도체 업종의 강세에 힘입어 나스닥(+1.17%)과 S&P500(+0.71%) 중심으로 상승 마감했습니다. 오라클 실적 발표와 AI 트레이드가 시장의 핵심 주목을 ",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-14",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-12-14-us-pre.html",
-    "summary": "현재 프리장 시장은 S&P500 선물(+0.52%)이 오르는 반면 나스닥 선물(-0.28%)은 소폭 약세를 보이는 혼조세를 나타내고 있습니다. 오라클 실적과 AI 트레이드, 중앙은행 금리 결정을 앞두고 태양광/신재생(+1.07%), 에너지(+0.70%",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
