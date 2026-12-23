@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-23",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-23-us-pre.html",
+    "summary": "현재 프리장 시장은 S&P500 선물(+0.23%)과 나스닥 선물(+0.26%)이 소폭 상승하며 PCE 물가지수 발표를 앞두고 둔화된 관망세를 나타내고 있습니다. 알파벳(+0.68%), 넷플릭스(+0.22%) 등 일부 빅테크와 헬스케어(+0.32%),",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-23",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-23-post.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-15",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-15-us.html",
-    "summary": "금일 미국 증시는 기술주 약세와 경기 둔화 우려 속에 S&P500(-1.15%), 나스닥(-1.18%), 다우(-1.01%) 등 3대 지수가 일제히 하락 마감했습니다. 반도체(-3.28%)와 기술/IT(-1.85%) 섹터가 내림세를 주도한 반면 태양광",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
