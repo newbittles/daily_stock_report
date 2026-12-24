@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-24",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-24-us-pre.html",
+    "summary": "현재 프리장 시장은 나스닥 선물(+1.67%)과 S&P500 선물(+1.12%)이 상승하며 뚜렷한 훈풍을 보이고 있습니다. 미·중 무역 휴전 연장 소식과 유가 하락(WTI $80.9, -0.48%) 속에 마이크로소프트(+0.77%), 테슬라(+0.54",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-24",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-24-post.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-16",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-16-us.html",
-    "summary": "S&P500 6,893(-1.30%) · 나스닥 23,106(-0.87%). 강세 섹터: 2차전지/리튬, 반도체, 기술/IT.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
