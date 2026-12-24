@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-24",
+    "time": "16:00",
+    "mode": "post_close",
+    "url": "reports/2026-12-24-post.html",
+    "summary": "코스피 5,246.4(+0.44%) · 코스닥 737.2(-0.45%). 강세 테마: 야놀자(Yanolja), AI 챗봇(챗GPT 등), 스페이스X(SpaceX).",
+    "kospi_pct": 0.44,
+    "kosdaq_pct": -0.45
+  },
+  {
+    "date": "2026-12-24",
     "time": "14:50",
     "mode": "pre_close",
     "url": "reports/2026-12-24-pre.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-12-16-us.html",
     "summary": "S&P500 6,893(-1.30%) · 나스닥 23,106(-0.87%). 강세 섹터: 2차전지/리튬, 반도체, 기술/IT.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-15",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-12-15-us-mid.html",
-    "summary": "금일 미국 증시는 필라델피아 반도체 지수(+1.82%)와 나스닥(+0.79%)의 강세에 힘입어 상승한 반면, 다우 지수(-0.06%)는 소폭 하락하며 혼조세로 마감했습니다. 오라클의 상승 및 인플레이션 우려 완화 속에서 반도체와 경기소비재 등 기술주 ",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
