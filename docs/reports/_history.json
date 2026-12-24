@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-24",
+    "time": "23:40",
+    "mode": "us_intraday",
+    "url": "reports/2026-12-24-us-mid.html",
+    "summary": "금일 미국 증시는 미·중 무역 휴전 소식과 연말 산타 랠리 기대감이 더해지며 다우(+0.54%), S&P500(+0.51%), 나스닥(+0.54%) 등 3대 지수가 일제히 상승 마감했습니다. 메타(+1.52%), 엔비디아(+1.39%) 등 빅테크와 함",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-24",
     "time": "21:50",
     "mode": "us_premarket",
     "url": "reports/2026-12-24-us-pre.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,871.1(-2.77%) · 코스닥 728.5(-1.62%). 강세 테마: 지역화폐, 자율주행차, 애플페이.",
     "kospi_pct": -2.77,
     "kosdaq_pct": -1.62
-  },
-  {
-    "date": "2026-12-16",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-16-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
