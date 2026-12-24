@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-24",
+    "time": "09:15",
+    "mode": "kr_open",
+    "url": "reports/2026-12-24-kr-open.html",
+    "summary": "코스피 5,265.0(+0.80%) · 코스닥 744.4(+0.52%). 강세 테마: AI 챗봇(챗GPT 등), 야놀자(Yanolja), 스페이스X(SpaceX).",
+    "kospi_pct": 0.8,
+    "kosdaq_pct": 0.52
+  },
+  {
+    "date": "2026-12-24",
     "time": "08:05",
     "mode": "kr_premarket",
     "url": "reports/2026-12-24-kr-pre.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 4,965.0(-3.24%) · 코스닥 735.5(+0.18%). 강세 테마: 지역화폐, 전자결제(전자화폐), 스테이블코인.",
     "kospi_pct": -3.24,
     "kosdaq_pct": 0.18
-  },
-  {
-    "date": "2026-12-15",
-    "time": "13:00",
-    "mode": "us_afterhours",
-    "url": "reports/2026-12-15-us-after.html",
-    "summary": "S&P500 6,985(-1.15%) · 나스닥 23,309(-1.18%). 강세 섹터: 태양광/신재생, 경기소비재, 2차전지/리튬.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
