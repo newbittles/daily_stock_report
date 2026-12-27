@@ -1,5 +1,14 @@
 [
   {
+    "date": "2026-12-28",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-28-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
     "date": "2026-12-26",
     "time": "07:00",
     "mode": "us_morning",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,039.7(+0.59%) · 코스닥 732.5(-1.08%). 강세 테마: 지역화폐, 남-북-러 가스관사업, 강관업체(Steel pipe).",
     "kospi_pct": 0.59,
     "kosdaq_pct": -1.08
-  },
-  {
-    "date": "2026-12-16",
-    "time": "14:50",
-    "mode": "pre_close",
-    "url": "reports/2026-12-16-pre.html",
-    "summary": "코스피 5,041.1(+0.62%) · 코스닥 731.9(-1.17%). 강세 테마: 지역화폐, 남-북-러 가스관사업, 강관업체(Steel pipe).",
-    "kospi_pct": 0.62,
-    "kosdaq_pct": -1.17
   }
 ]
