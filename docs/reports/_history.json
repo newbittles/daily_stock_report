@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-28",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-28-us-pre.html",
+    "summary": "현재 미국 프리장은 대중국 반도체 수출 규제 강화 우려로 반도체 및 기술주가 하락을 주도하며 지수 선물이 약보합세를 나타내고 있습니다. 반도체(-2.35%)와 기술/IT(-1.48%) 섹터가 내림세를 보이는 반면, 태양광/신재생(+0.78%) 및 에너",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-28",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-28-post.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,118.1(+1.56%) · 코스닥 740.0(+1.02%). 강세 테마: 손해보험, 생명보험, 뉴로모픽 반도체.",
     "kospi_pct": 1.56,
     "kosdaq_pct": 1.02
-  },
-  {
-    "date": "2026-12-17",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-17-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
