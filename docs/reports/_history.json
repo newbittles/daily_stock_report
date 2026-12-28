@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-29",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-29-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-29",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-29-us.html",
@@ -529,14 +538,5 @@
     "summary": "코스피가 1.78% 상승하며 대형 반도체주와 금융·보험주의 동반 강세 속에 장 마감을 앞두고 높은 상승 흐름을 유지하고 있습니다.",
     "kospi_pct": 1.78,
     "kosdaq_pct": 0.91
-  },
-  {
-    "date": "2026-12-17",
-    "time": "13:00",
-    "mode": "us_afterhours",
-    "url": "reports/2026-12-17-us-after.html",
-    "summary": "S&P500 6,974(+1.17%) · 나스닥 23,448(+1.48%). 강세 섹터: 반도체, 기술/IT, 2차전지/리튬.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
