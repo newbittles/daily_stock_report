@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-28",
+    "time": "11:40",
+    "mode": "midday",
+    "url": "reports/2026-12-28-midday.html",
+    "summary": "오늘 한국 증시는 대형 반도체 및 자동차주의 약세로 코스피가 하락하는 반면 코스닥은 희토류·요소수와 바이오 테마 강세에 힘입어 1%대 상승하는 차별화 장세를 보이고 있습니다. 특히 주요 종목인 현대차는 장 초반 실적 우려로 -7.0%까지 급락한 뒤 낙",
+    "kospi_pct": -0.83,
+    "kosdaq_pct": 1.03
+  },
+  {
+    "date": "2026-12-28",
     "time": "09:15",
     "mode": "kr_open",
     "url": "reports/2026-12-28-kr-open.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-12-16-us-mid.html",
     "summary": "S&P500 6,928(+0.49%) · 나스닥 23,329(+0.95%). 강세 섹터: 반도체, 기술/IT, 2차전지/리튬.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-16",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-12-16-us-pre.html",
-    "summary": "현재 프리장 시장은 직전 정규장의 하락세를 딛고 나스닥 선물(+0.31%)과 S&P500 선물(+0.05%)이 상승하며 기술주 중심의 반등세를 보이고 있습니다. 반도체(+3.78%) 및 기술/IT(+1.84%) 섹터가 AI 모멘텀 재점화에 힘입어 시장",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
