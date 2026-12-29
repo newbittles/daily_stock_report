@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-29",
+    "time": "16:00",
+    "mode": "post_close",
+    "url": "reports/2026-12-29-post.html",
+    "summary": "코스피 5,238.4(+1.93%) · 코스닥 761.8(+3.27%). 강세 테마: 고체산화물 연료전지(SOFC), 2차전지(나트륨이온), 전력저장장치(ESS).",
+    "kospi_pct": 1.93,
+    "kosdaq_pct": 3.27
+  },
+  {
+    "date": "2026-12-29",
     "time": "14:50",
     "mode": "pre_close",
     "url": "reports/2026-12-29-pre.html",
@@ -529,14 +538,5 @@
     "summary": "",
     "kospi_pct": 0.0,
     "kosdaq_pct": 0.0
-  },
-  {
-    "date": "2026-12-18",
-    "time": "06:30",
-    "mode": "us_morning",
-    "url": "reports/2026-12-18-us.html",
-    "summary": "S&P500 7,197(+3.19%) · 나스닥 24,420(+4.14%). 강세 섹터: 반도체, 기술/IT, 태양광/신재생.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
