@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-29",
+    "time": "13:00",
+    "mode": "us_afterhours",
+    "url": "reports/2026-12-29-us-after.html",
+    "summary": "S&P500 7,419(-0.16%) · 나스닥 25,091(-0.38%). 강세 섹터: 반도체, 에너지, 헬스케어/바이오.",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-29",
     "time": "11:40",
     "mode": "midday",
     "url": "reports/2026-12-29-midday.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-12-17-us-mid.html",
     "summary": "S&P500 7,087(+1.68%) · 나스닥 23,978(+2.34%). 강세 섹터: 반도체, 기술/IT, 태양광/신재생.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-17",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-12-17-us-pre.html",
-    "summary": "현재 프리장 시장은 나스닥 선물(+0.93%)과 S&P500 선물(+0.72%)이 강세를 나타내며 2일 연속 상승 흐름을 이어가고 있습니다. 필라델피아 반도체 지수가 직전 정규장에서 5.99% 급등한 데 이어 반도체(+3.27%)와 기술/IT(+2.6",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
