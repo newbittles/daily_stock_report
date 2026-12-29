@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-29",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-29-us-pre.html",
+    "summary": "미 증시 프리장은 나스닥 선물(-0.34%)과 S&P500 선물(-0.14%)이 하락하며 기술주 중심의 약세 분위기가 형성되어 있습니다. 유가 상승(+1.36%) 영향으로 에너지 섹터(+0.35%)가 강세를 보이는 반면 방산(-0.44%) 및 경기소비",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-29",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-29-post.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,162.1(+0.16%) · 코스닥 749.8(+0.85%). 강세 테마: 광통신(광케이블/광섬유 등), 양자암호/양자컴퓨팅, 오가노이드.",
     "kospi_pct": 0.16,
     "kosdaq_pct": 0.85
-  },
-  {
-    "date": "2026-12-18",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-18-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
