@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-29",
+    "time": "09:15",
+    "mode": "kr_open",
+    "url": "reports/2026-12-29-kr-open.html",
+    "summary": "코스피 5,198.5(+1.16%) · 코스닥 749.0(+1.54%). 강세 테마: 보안주(정보), 모더나(MODERNA), 딥페이크(deepfake).",
+    "kospi_pct": 1.16,
+    "kosdaq_pct": 1.54
+  },
+  {
+    "date": "2026-12-29",
     "time": "08:05",
     "mode": "kr_premarket",
     "url": "reports/2026-12-29-kr-pre.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,153.7(+2.26%) · 코스닥 743.5(+1.49%). 강세 테마: 손해보험, 보안주(정보), 생명보험.",
     "kospi_pct": 2.26,
     "kosdaq_pct": 1.49
-  },
-  {
-    "date": "2026-12-17",
-    "time": "14:50",
-    "mode": "pre_close",
-    "url": "reports/2026-12-17-pre.html",
-    "summary": "코스피가 1.78% 상승하며 대형 반도체주와 금융·보험주의 동반 강세 속에 장 마감을 앞두고 높은 상승 흐름을 유지하고 있습니다.",
-    "kospi_pct": 1.78,
-    "kosdaq_pct": 0.91
   }
 ]
