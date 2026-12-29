@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-30",
+    "time": "08:05",
+    "mode": "kr_premarket",
+    "url": "reports/2026-12-30-kr-pre.html",
+    "summary": "",
+    "kospi_pct": 0.0,
+    "kosdaq_pct": 0.0
+  },
+  {
+    "date": "2026-12-30",
     "time": "06:30",
     "mode": "us_morning",
     "url": "reports/2026-12-30-us.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,141.2(-0.24%) · 코스닥 748.0(+0.61%). 강세 테마: 오가노이드, 원자력발전소 해체, 광통신(광케이블/광섬유 등).",
     "kospi_pct": -0.24,
     "kosdaq_pct": 0.61
-  },
-  {
-    "date": "2026-12-18",
-    "time": "13:00",
-    "mode": "us_afterhours",
-    "url": "reports/2026-12-18-us-after.html",
-    "summary": "S&P500 7,197(+3.19%) · 나스닥 24,420(+4.14%). 강세 섹터: 반도체, 기술/IT, 태양광/신재생.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
   }
 ]
