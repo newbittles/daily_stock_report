@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-30",
+    "time": "14:50",
+    "mode": "pre_close",
+    "url": "reports/2026-12-30-pre.html",
+    "summary": "코스피 5,170.5(-1.30%) · 코스닥 778.0(+2.12%). 강세 테마: 모더나(MODERNA), 의료AI, 바이오시밀러(복제 바이오의약품).",
+    "kospi_pct": -1.3,
+    "kosdaq_pct": 2.12
+  },
+  {
+    "date": "2026-12-30",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-30-us-after.html",
@@ -527,15 +536,6 @@
     "mode": "us_morning",
     "url": "reports/2026-12-19-us.html",
     "summary": "S&P500 7,301(+1.46%) · 나스닥 24,888(+1.92%). 강세 섹터: 방산/우주항공, 에너지, 경기소비재.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-18",
-    "time": "23:40",
-    "mode": "us_intraday",
-    "url": "reports/2026-12-18-us-mid.html",
-    "summary": "S&P500 7,198(-0.00%) · 나스닥 24,395(-0.12%). 강세 섹터: 에너지, 금융, 경기소비재.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
