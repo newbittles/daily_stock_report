@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-30",
+    "time": "13:00",
+    "mode": "us_afterhours",
+    "url": "reports/2026-12-30-us-after.html",
+    "summary": "미국 증시는 빅테크와 반도체 업종의 약세 속에 S&P500(-0.34%), 나스닥(-0.61%), 다우(-0.05%)가 일제히 하락 마감했습니다. 에너지(+1.30%), 태양광/신재생(+0.49%), 헬스케어(+0.20%) 섹터는 상승한 반면 반도체(",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-30",
     "time": "11:40",
     "mode": "midday",
     "url": "reports/2026-12-30-midday.html",
@@ -527,15 +536,6 @@
     "mode": "us_intraday",
     "url": "reports/2026-12-18-us-mid.html",
     "summary": "S&P500 7,198(-0.00%) · 나스닥 24,395(-0.12%). 강세 섹터: 에너지, 금융, 경기소비재.",
-    "kospi_pct": null,
-    "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-18",
-    "time": "21:50",
-    "mode": "us_premarket",
-    "url": "reports/2026-12-18-us-pre.html",
-    "summary": "S&P500 선물 7,250(+0.25%) · 나스닥 선물 27,548(+0.44%). 강세 섹터: 태양광/신재생, 2차전지/리튬, 방산/우주항공.",
     "kospi_pct": null,
     "kosdaq_pct": null
   }
