@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-30",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-30-us-pre.html",
+    "summary": "현재 미국 프리장 시장은 연준(Fed) 의사록 공개를 앞둔 관망세 속에서 나스닥 선물(+0.21%)과 S&P500 선물(+0.02%)이 소폭 상승하며 잔잔한 강보합세를 나타내고 있습니다. 직전 정규장에서 필라델피아 반도체 지수(-1.94%)가 하락했으",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-30",
     "time": "16:00",
     "mode": "post_close",
     "url": "reports/2026-12-30-post.html",
@@ -529,14 +538,5 @@
     "summary": "오늘 국내 증시는 코스닥이 1.8% 넘게 급등하며 장세를 주도하는 가운데, 오가노이드·스마트팩토리·원격진료 등 IT/바이오 신기술 테마와 현대모비스·LG전자 등 자동차 및 전장 대표주를 중심으로 강한 상승 흐름을 보이고 있습니다. \n\n장중 종목별 궤적",
     "kospi_pct": 0.79,
     "kosdaq_pct": 1.83
-  },
-  {
-    "date": "2026-12-21",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-21-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
