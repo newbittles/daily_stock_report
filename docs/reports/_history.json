@@ -1,6 +1,15 @@
 [
   {
     "date": "2026-12-31",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2026-12-31-us-pre.html",
+    "summary": "현재 미국 프리장 시장은 직전 정규장의 하락 마감(S&P500 -0.84%, 다우 -0.98%) 영향으로 전반적인 약세를 나타내고 있습니다. 유가 급등(WTI +5.61%)과 금 가격 상승(+1.18%) 속에 에너지 섹터가 강세를 주도하는 반면, 반도",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2026-12-31",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2026-12-31-us-after.html",
@@ -529,14 +538,5 @@
     "summary": "S&P500 선물 7,406(+0.15%) · 나스닥 선물 28,206(-0.27%). 강세 섹터: 에너지, 경기소비재, 방산/우주항공.",
     "kospi_pct": null,
     "kosdaq_pct": null
-  },
-  {
-    "date": "2026-12-21",
-    "time": "16:00",
-    "mode": "post_close",
-    "url": "reports/2026-12-21-post.html",
-    "summary": "코스피 5,290.3(+2.72%) · 코스닥 759.2(+1.64%). 강세 테마: 오가노이드, 원격진료/비대면진료(U-Healthcare), 의료AI.",
-    "kospi_pct": 2.72,
-    "kosdaq_pct": 1.64
   }
 ]
