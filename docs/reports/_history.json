@@ -1,6 +1,15 @@
 [
   {
     "date": "2027-01-01",
+    "time": "19:00",
+    "mode": "us_premarket",
+    "url": "reports/2027-01-01-us-pre.html",
+    "summary": "직전 정규장의 약세 흐름과 지정학적 불안감이 이어지며 현재 프리장은 기술주 중심의 약세 분위기가 지속되고 있습니다. 국제 유가(+5.91%)와 금(+1.79%) 급등 속에 에너지(+0.11%) 및 2차전지/리튬(+1.29%) 섹터만 선방할 뿐, 반도체",
+    "kospi_pct": null,
+    "kosdaq_pct": null
+  },
+  {
+    "date": "2027-01-01",
     "time": "13:00",
     "mode": "us_afterhours",
     "url": "reports/2027-01-01-us-after.html",
@@ -529,14 +538,5 @@
     "summary": "코스피 5,243.4(-0.89%) · 코스닥 752.6(-0.87%). 강세 테마: 고체산화물 연료전지(SOFC), 모더나(MODERNA), 요소수.",
     "kospi_pct": -0.89,
     "kosdaq_pct": -0.87
-  },
-  {
-    "date": "2026-12-22",
-    "time": "08:05",
-    "mode": "kr_premarket",
-    "url": "reports/2026-12-22-kr-pre.html",
-    "summary": "",
-    "kospi_pct": 0.0,
-    "kosdaq_pct": 0.0
   }
 ]
